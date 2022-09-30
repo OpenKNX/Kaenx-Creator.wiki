@@ -4,7 +4,9 @@ This is the view where you can edit the Catalog.xml.
 ## CatalogSection
 On the left is the structure of all CatalogSections.  
 Each Section **must** contain a name and a number. The Number is a string an can therefor contain letters.  
-You can edit the Text in all supported Languages here.
+You can edit the Text in all supported Languages here.  
+  
+You can use the [Naming Conventions from OpenKNX](https://github.com/OpenKNX/OpenKNX/wiki/Naming-Conventions#device-names) to struct your Catalog
 
 ## CatalogItem
 ![Item](/OpenKnx/Kaenx-Creator/wiki/Assets/Catalog_Item.JPG)

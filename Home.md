@@ -37,7 +37,7 @@ The ApplicationHash is calculated when published so don't worry about that.
 
 ---
 ## Connection between all
-To understand the KnxProd let us start with a diagrim which shows the relation between [Catalog](/OpenKnx/Kaenx-Creator/wiki/Catalog), [Hardware](/OpenKnx/Kaenx-Creator/wiki/Hardware), Product (See Hardware), [Application](/OpenKnx/Kaenx-Creator/wiki/Application).
+To understand the KnxProd let us start with a diagrim which shows the relation between [Catalog](/OpenKnx/Kaenx-Creator/wiki/Catalog), [Hardware](/OpenKnx/Kaenx-Creator/wiki/Hardware), [Product](/OpenKnx/Kaenx-Creator/wiki/Hardware#devices), [Application](/OpenKnx/Kaenx-Creator/wiki/Application).
 
 ```mermaid
 graph TD
@@ -55,7 +55,7 @@ A Section can contain more [CatalogSections](/OpenKnx/Kaenx-Creator/wiki/Catalog
 A [CatalogItem](/OpenKnx/Kaenx-Creator/wiki/Catalog#catalogitem) will be displayed by the ETS when you want to import a Product in your Project or when you want to import a new KnxProd.  
 The [CatalogItem](/OpenKnx/Kaenx-Creator/wiki/Catalog#catalogitem) points to a Hardware (in the Hardware.xml) and a specific ApplicationVersion.  
   
-Each Hardware can have multiple [Products](/OpenKnx/Kaenx-Creator/wiki/Hardware#product) and ApplicationPrograms.
+Each Hardware can have multiple [Products](/OpenKnx/Kaenx-Creator/wiki/Hardware#devices) and ApplicationPrograms.
 
 ---
 ## Let's get started
