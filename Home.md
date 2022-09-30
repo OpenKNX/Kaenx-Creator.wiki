@@ -26,7 +26,7 @@ Since a KnxProd can contain multiple Manufacturer each has an own folder with it
 It contains [Catalog](/OpenKnx/Kaenx-Creator/wiki/Catalog.md), [Hardware](/OpenKnx/Kaenx-Creator/wiki/Hardware.md) and [Application](/OpenKnx/Kaenx-Creator/wiki/Application.md) files.
 
 ##### M-XXXX/Catalog.xml
-Here are all [CatalogSections](/Catalog.md#catalogsection) and [CatalogItems](/Catalog.md#catalogitem).  
+Here are all [CatalogSections](/OpenKnx/Kaenx-Creator/wiki/Catalog.md#catalogsection) and [CatalogItems](/OpenKnx/Kaenx-Creator/wiki/Catalog.md#catalogitem).  
 They will be displayed in the ETS Catalog to filter Manufacturer or Categories (Sensors, Actors, Gateway, etc.).  
 
 ##### M-XXXX/M-XXXX_A-XXXX-XX-XXXX.xml
