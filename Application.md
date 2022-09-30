@@ -32,4 +32,4 @@ So you don't have to import every little change in to ETS.
 Simply right-click on the Version and select "Open in ProdViewer".
 
 ## Let's go
-Let's head over to our new created [ApplicationVersion](/OpenKnx/Kaenx-Creator/wiki/Version/General)
+Let's head over to our new created [ApplicationVersion](/OpenKnx/Kaenx-Creator/wiki/Version_General)

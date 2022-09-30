@@ -8,8 +8,8 @@ This is the view where you can edit the Catalog.xml.
 > OpenKNX uses for every Device SerialNumber 1 and Version 1
 > Since almost every Project runs on RP2040
 
-**Bus Current:** How much mA your Device needs on the KNX Bus.  
-**Device has an Physical Address:** Every DIY-Device has an PA. (except PowerSupply)
+**Bus Current:** How much current (mA) your Device needs on the KNX Bus.  
+**Device has an Physical Address:** Every DIY-Device has an PA. (except PowerSupply)  
 **Device is a Power Supply:** Is it a Power Supply?  
 **Device is a Coupler:** Is it a coupler or router?  
 **Device is IP Enabled:** Does it use KNXnetIP? (like Routers oder KNX-IP Devces)  

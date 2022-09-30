@@ -12,7 +12,7 @@
 * **[Publish](https://github.com/OpenKnx/Kaenx-Creator/wiki/Publish)**
 
 # Application Version
-* **[General](https://github.com/OpenKnx/Kaenx-Creator/wiki/Version/General)**
+* **[General](https://github.com/OpenKnx/Kaenx-Creator/wiki/Version_General)**
 * **[Check](https://github.com/OpenKnx/Kaenx-Creator/wiki/Version/Check)**
 * **[Memory](https://github.com/OpenKnx/Kaenx-Creator/wiki/Version/Memory)**
 * **[Parametertypes](https://github.com/OpenKnx/Kaenx-Creator/wiki/Version/ParameterTypes)**
