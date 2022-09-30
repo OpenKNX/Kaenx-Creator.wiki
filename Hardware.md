@@ -20,7 +20,7 @@ This is the view where you can edit the Catalog.xml.
 ![Devices](/OpenKnx/Kaenx-Creator/wiki/Assets/Hardware_Devices.JPG)
 To add a new Device just select the last row and enter a new Name.  
 Text and Description will be displayes on import an in the ETS Catalog.  
-**Ordernumber:** Has to be unique. It has nothing to do with[PID_PROPERTY](/OpenKnx/Kaenx-Creator/wiki/Other/Properties)  
+**Ordernumber:** Has to be unique. It has nothing to do with[PID_PROPERTY](/OpenKnx/Kaenx-Creator/wiki/Other_Properties)  
 **Device is REG:** Check if your device can be mounted in a power distributor.
 
 ## Applications

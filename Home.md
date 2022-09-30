@@ -13,7 +13,7 @@ Each KnxProd has this Files:
 
 
 ##### knx_master.xml
-This file contains all [Manufacturers](/OpenKnx/Kaenx-Creator/wiki/ManufacturerId), [DatapointTypes](/OpenKnx/Kaenx-Creator/wiki/Other/DatapointTypes), [MaskVersions](/OpenKnx/Kaenx-Creator/wiki/Other/MaskVersion), InterfaceObject/PropertyIndex for [Properties](/OpenKnx/Kaenx-Creator/wiki/Other/Properties) and many more information.  
+This file contains all [Manufacturers](/OpenKnx/Kaenx-Creator/wiki/ManufacturerId), [DatapointTypes](/OpenKnx/Kaenx-Creator/wiki/Other_DatapointTypes), [MaskVersions](/OpenKnx/Kaenx-Creator/wiki/Other_MaskVersion), InterfaceObject/PropertyIndex for [Properties](/OpenKnx/Kaenx-Creator/wiki/Other_Properties) and many more information.  
 
 
 ##### M-XXXX.signature
@@ -29,7 +29,7 @@ Here are all [CatalogSections](/OpenKnx/Kaenx-Creator/wiki/Catalog#catalogsectio
 They will be displayed in the ETS Catalog to filter Manufacturer or Categories (Sensors, Actors, Gateway, etc.).  
 
 ##### M-XXXX/M-XXXX_A-XXXX-XX-XXXX.xml
-For each [Application](/OpenKnx/Kaenx-Creator/wiki/Version/General) in the KnxProd there is an xml file which contains the parameters, comobjects and oll other stuff.  
+For each [Application](/OpenKnx/Kaenx-Creator/wiki/Version_General) in the KnxProd there is an xml file which contains the parameters, comobjects and oll other stuff.  
 The pattern for the Id is: M-[ManuId]_A-[ApplicationNumber]-[ApplicationVersion]-[ApplicationHash]. 
 The ApplicationHash is calculated when published so don't worry about that.
   
