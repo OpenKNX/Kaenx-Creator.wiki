@@ -2,7 +2,6 @@
 
 Keanx-Creator is a tool for creating Knx-Productdabases which you can import in ETS.  
 
----
 ## Structure of a KnxProd
 
 Each KnxProd has this Files:
@@ -35,7 +34,6 @@ The pattern for the Id is: M-[ManuId]_A-[ApplicationNumber]-[ApplicationVersion]
 The ApplicationHash is calculated when published so don't worry about that.
   
 
----
 ## Connection between all
 To understand the KnxProd let us start with a diagrim which shows the relation between [Catalog](/OpenKnx/Kaenx-Creator/wiki/Catalog), [Hardware](/OpenKnx/Kaenx-Creator/wiki/Hardware), [Product](/OpenKnx/Kaenx-Creator/wiki/Hardware#devices), [Application](/OpenKnx/Kaenx-Creator/wiki/Application).
 
@@ -57,6 +55,5 @@ The [CatalogItem](/OpenKnx/Kaenx-Creator/wiki/Catalog#catalogitem) points to a H
   
 Each Hardware can have multiple [Products](/OpenKnx/Kaenx-Creator/wiki/Hardware#devices) and ApplicationPrograms.
 
----
 ## Let's get started
 Since we know now what a KnxProd contains let's start with [General Information](/OpenKnx/Kaenx-Creator/wiki/General).

@@ -27,3 +27,6 @@ Text and Description will be displayes on import an in the ETS Catalog.
 ![Devices](/OpenKnx/Kaenx-Creator/wiki/Assets/Hardware_Applications.JPG)
 Simply select an [Application](/OpenKnx/Kaenx-Creator/wiki/Application) which is supported by this Hardware.
 > Versions can be selected when you [publish](/OpenKnx/Kaenx-Creator/wiki/Publish) your [Application](/OpenKnx/Kaenx-Creator/wiki/Application)
+
+## Let's go
+Now we can start adding an [Application](/OpenKnx/Kaenx-Creator/wiki/Application).

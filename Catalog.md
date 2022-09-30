@@ -13,3 +13,6 @@ You can use the [Naming Conventions from OpenKNX](https://github.com/OpenKNX/Ope
 When you make an CatalogItem just uncheck "Element is a category".  
 Now you can select the [Hardware](/OpenKnx/Kaenx-Creator/wiki/Hardware)
 But Attention!! The Number of a CatalogItem **has to be** an **Unsigned Interger** (only positive numbers).
+
+## Let's go
+Now let us add a [Hardware](/OpenKnx/Kaenx-Creator/wiki/Hardware).
