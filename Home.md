@@ -2,6 +2,9 @@
 
 Keanx-Creator is a tool for creating Knx-Productdabases which you can import in ETS.  
 
+---
+## Structure of a KnxProd
+
 Each KnxProd has this Files:
 - knx_master.xml
 - M-XXXX.signature
@@ -20,10 +23,10 @@ There are a lot of programs which can sign a folder with the files so you can im
 
 ##### M-XXXX/ (Folder)
 Since a KnxProd can contain multiple Manufacturer each has an own folder with its [ManufacturerId](https://github.com/OpenKnx/Kaenx-Creator/wiki/ManufacturerId).  
-It contains Catalog, Hardware and Application files.
+It contains [Catalog](/Catalog.md), [Hardware](/Hardware.md) and [Application](/Application.md) files.
 
 ##### M-XXXX/Catalog.xml
-Here are all CatalogSections and CatalogItems.  
+Here are all [CatalogSections](/Catalog.md#catalogsection) and [CatalogItems](/Catalog.md#catalogitem).  
 They will be displayed in the ETS Catalog to filter Manufacturer or Categories (Sensors, Actors, Gateway, etc.).  
 
 ##### M-XXXX/M-XXXX_A-XXXX-XX-XXXX.xml
@@ -32,10 +35,8 @@ The pattern for the Id is: M-[ManuId]_A-[ApplicationNumber]-[ApplicationVersion]
 The ApplicationHash is calculated when published so don't worry about that.
   
 
-  
-  
-  
-### Connection between all
+---
+## Connection between all
 To understand the KnxProd let us start with a diagrim which shows the relation between [Catalog](https://github.com/OpenKnx/Kaenx-Creator/wiki/Catalog), [Hardware](https://github.com/OpenKnx/Kaenx-Creator/wiki/Hardware), Product (See Hardware), [Application](https://github.com/OpenKnx/Kaenx-Creator/wiki/Application).
 
 ```mermaid
@@ -49,13 +50,13 @@ graph TD
     G --> |1-n| F
 ```
 It starts with the Catalog. The Catalog will be displayes by teh ETS to filter Manufacturer or categories.  
-Each category is a CatalogSection.  
-A Section can contain more CatalogSections or one or more CatalogItems.  
-A CatalogItem will be displayed by the ETS when you want to import a Product in your Project or when you want to import a new KnxProd.  
-The CatalogItem points to a Hardware (in the Hardware.xml) and a specific ApplicationVersion.  
+Each category is a [CatalogSection](/Catalog.md#catalogsection).  
+A Section can contain more [CatalogSections](/Catalog.md#catalogsection) or one or more [CatalogItems](/Catalog.md#catalogitem).  
+A [CatalogItem](/Catalog.md#catalogitem) will be displayed by the ETS when you want to import a Product in your Project or when you want to import a new KnxProd.  
+The [CatalogItem](/Catalog.md#catalogitem) points to a Hardware (in the Hardware.xml) and a specific ApplicationVersion.  
   
-Each Hardware can have multiple Products and ApplicationPrograms.
+Each Hardware can have multiple [Products](/Hardware.md#product) and ApplicationPrograms.
 
-
-### Let's get started
-Since we know now what a KnxProd contains let's start with the [Catalog](https://github.com/OpenKnx/Kaenx-Creator/wiki/Catalog).
+---
+## Let's get started
+Since we know now what a KnxProd contains let's start with [General Information](https://github.com/OpenKnx/Kaenx-Creator/wiki/General).
