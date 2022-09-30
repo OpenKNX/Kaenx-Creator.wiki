@@ -1,49 +1,110 @@
 ![Overview](/OpenKnx/Kaenx-Creator/wiki/Assets/Version_General.JPG)  
 This is the view where you can edit all general information of your Version.
 
-**Name:** For internal use only.  
-**Text:** Will not be dispayes.  
-**Version:** Versionnumber of your Version.
-> The Unsigned Integer will be splittet in *HighNibble*.*LowNibble*
-01 = V 0.1
-10 = V 0.10
-16 = V 1.0
-18 = V 1.2
-32 = V 2.0
-
-**Replaces following Versions:** If you enter here an older Versionnumber the ETS will an *Update* button.
-> Update means all parameters keep theyre configuration.
-Otherwise the ETS will only display *Change* which overwrites all parameters with the default value.
-
-**Text:** For internal use only.  
-**Languages/Edit:** Here you can add new Languages or remove unused ones.  
-**Default Language:** The default language in the application XML.  
-**Generate ParameterRefs automaticly:** Ich you check this field [ParameterRefs](/OpenKnx/Kaenx-Creator/wiki/Version_ParameterRef) will be generated automaticly. So you dont have to worry about them. Each [Parameter](/OpenKnx/Kaenx-Creator/wiki/Version_ParameterRef) will have exactly one [Parameter](/OpenKnx/Kaenx-Creator/wiki/Version_ParameterRef).
-> If you import an Application this option will be unchecked.
-
-**Generate ComObjectRefs automaticly:** Same as above with [ComObjects](/OpenKnx/Kaenx-Creator/wiki/Version_ComObjectRef).  
-**Activate Unions:** Check if you want to use Unions in your Version.  
-> Unions can store multiple Parameters.  
-Only **one** Parameter can be active at the same time in the Union.  
-You can also select a default if no Parameter is active.
-
-**Activate Modules:** Check if you want to use [Modules](/OpenKnx/Kaenx-Creator/wiki/Version_Module).  
-**Activate Messages:** Check if you want to use [Messages](/OpenKnx/Kaenx-Creator/wiki/Version_Message).  
-**Activate Help:** Check if you want to use [Helptexts](/OpenKnx/Kaenx-Creator/wiki/Version_Helptext).  
-**Is PreETS4:** Use this if you want the ETS to handle your KnxProd like ETS3. (See [PreETS4](/OpenKnx/Kaenx-Creator/wiki/PreETS4))  
-**Addresstable:** Specify the Addresstable
-> View depends on [MaskVersion](/OpenKnx/Kaenx-Creator/wiki/Other_MaskVersion).
-Memory and Offset is visible to Absoulte only.  
-
-
-**Associationtable:** Specify the associationtable.
-> View depends on [MaskVersion](/OpenKnx/Kaenx-Creator/wiki/Other_MaskVersion).
-Memory and Offset is visible to Absoulte only. 
-
-**ComObjecttable:** Specify comobjecttable.
-> View depends on [MaskVersion](/OpenKnx/Kaenx-Creator/wiki/Other_MaskVersion).
-Only visible for Absolute.  
-
+<table>
+    <tr>
+        <th>Property</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <th>Name</th>
+        <td>For internal use only</td>
+    </tr>
+    <tr>
+        <th>Text</th>
+        <td>Will not be dispayed</td>
+    </tr>
+    <tr>
+        <th>Version</th>
+        <td>Versionnumber of your Version|</td>
+    </tr>
+    <tr>
+        <td></td>
+        <td>
+            The Unsigned Integer will be splittet in <i>HighNibble</i>.<i>LowNibble</i><br />
+            01 = V 0.1<br />
+            16 = V 1.0
+        </td>
+    </tr>
+    <tr>
+        <th>Replaces following Versions</th>
+        <td>If you enter here an older Versionnumber the ETS will an <i>Update</i> button.</td>
+    </tr>
+    <tr>
+        <td></td>
+        <td>
+            Update means all parameters keep theyre configuration. Otherwise the ETS will only display *Change* which overwrites all parameters with the default value
+        </td>
+    </tr>
+    <tr>
+        <th>Languages/Edit</th>
+        <td>Here you can add new Languages or remove unused ones</td>
+    </tr>
+    <tr>
+        <th>Default Language</th>
+        <td>The default language in the application XML</td>
+    </tr>
+    <tr>
+        <th>Generate ParameterRefs automaticly</th>
+        <td>If you check this field <a href="/OpenKnx/Kaenx-Creator/wiki/Version_ParameterRef">ParameterRefs</a> will be generated automaticly.</td>
+    </tr>
+    <tr>
+        <td></td>
+        <td>
+            So you dont have to worry about them. Each <a href="/OpenKnx/Kaenx-Creator/wiki/Version_Parameter">Parameter</a> will have exactly one <a href="/OpenKnx/Kaenx-Creator/wiki/Version_ParameterRef">ParameterRef</a>. If you import an Application this option will be unchecked.
+        </td>
+    </tr>
+    <tr>
+        <th>Generate ComObjectRefs automaticly</th>
+        <td>Same as above with <a href="/OpenKnx/Kaenx-Creator/wiki/Version_ComObjectRef">ComObjectRef</a></td>
+    </tr>
+    <tr>
+        <th>Activate Unions</th>
+        <td>Check if you want to use <a href="/OpenKnx/Kaenx-Creator/wiki/Version_Union">Union</a> in your Version</td>
+    </tr>
+    <tr>
+        <td></td>
+        <td>
+            <a href="/OpenKnx/Kaenx-Creator/wiki/Version_Union">Unions</a> can store multiple <a href="/OpenKnx/Kaenx-Creator/wiki/Version_Parameter">Parameters</a>. Only <b>one</b> <a href="/OpenKnx/Kaenx-Creator/wiki/Version_Parameter">Parameter</a> can be active at the same time in the <a href="/OpenKnx/Kaenx-Creator/wiki/Version_Union">Union</a>. You can also select a default if no <a href="/OpenKnx/Kaenx-Creator/wiki/Version_Parameter">Parameter</a> is active.
+        </td>
+    </tr>
+    <tr>
+        <th>Activate Modules</th>
+        <td>Check if you want to use <a href="/OpenKnx/Kaenx-Creator/wiki/Version_Module">Modules</a></td>
+    </tr>
+    <tr>
+        <th>Activate Messages</th>
+        <td>Check if you want to use <a href="/OpenKnx/Kaenx-Creator/wiki/Version_Messages">Messages</a></td>
+    </tr>
+    <tr>
+        <th>Activate Help</th>
+        <td>Check if you want to use <a href="/OpenKnx/Kaenx-Creator/wiki/Version_Helptext">Helptexts</a></td>
+    </tr>
+    <tr>
+        <th>Is PreETS4</th>
+        <td>Use this if you want the ETS to handle your KnxProd like ETS3. (See <a href="/OpenKnx/Kaenx-Creator/wiki/Other_PreETS4">PreETS4</a>)</td>
+    </tr>
+    <tr>
+        <th>Addresstable</th>
+        <td>Specify the Addresstable</td>
+    </tr>
+    <tr>
+        <th>Associationtable</th>
+        <td>Specify the associationtable</td>
+    </tr>
+    <tr>
+        <th>ComObjecttable</th>
+        <td>Specify comobjecttable</td>
+    </tr>
+    <tr>
+        <td></td>
+        <td>
+            View depends on <a href="/OpenKnx/Kaenx-Creator/wiki/Other_MaskVersion">MaskVersion</a>.<br />
+            Memory and Offset is visible to Absoulte only.<br />
+            Offset is visivle to Relative only.
+        </td>
+    </tr>
+</table>​
 
 ## Let's go
 Now we can create a [Memory](/OpenKnx/Kaenx-Creator/wiki/Version_Memory).
