@@ -5,7 +5,7 @@ ParameterBlocks can be nested.
 ![Overview](/OpenKnx/Kaenx-Creator/wiki/Assets/Dynamic_Sample2_ETS.JPG)  
 
 In the Image above you can see that the ParameterBlock has a `-` on the left. Its for collapsing and unfolding the Channel.  
-Let's see it in the Creator Tool:
+Let's see it in the Creator Tool:  
 ![Overview](/OpenKnx/Kaenx-Creator/wiki/Assets/Dynamic_Sample2.JPG)  
 
 ## Options
