@@ -1,4 +1,4 @@
-![Overview](/Assets/Memory_Relative.JPG)  
+![Overview](/OpenKnx/Kaenx-Creator/wiki/Assets/Memory_Relative.JPG)  
 This is the view where you can edit memories.
 
 <table>
@@ -47,7 +47,7 @@ This is the view where you can edit memories.
 </table>
 
 ## Heatmap
-![Overview](/Assets/Memory_Heatmap.JPG)  
+![Overview](/OpenKnx/Kaenx-Creator/wiki/Assets/Memory_Heatmap.JPG)  
 You can show how much of your memory is used and by what type. 
 |Color|Used by|
 |----|----|
