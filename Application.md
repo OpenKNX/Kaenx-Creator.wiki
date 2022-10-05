@@ -50,7 +50,7 @@ You can edit your version there.
 
 ## Open ProdViewer
 ![Version](/OpenKnx/Kaenx-Creator/wiki/Assets/Application_ProdViewer.JPG)  
-You can simply view your dynamic Application in the [ProdViewer](/OpenKnx/Kaenx-Creator/wiki/Version_ProdViewer).  
+You can simply view your [dynamic](/OpenKNX/Kaenx-Creator/wiki/Dynamic_Home) Application in the [ProdViewer](/OpenKnx/Kaenx-Creator/wiki/Version_ProdViewer).  
 So you don't have to import every little change in to ETS.  
 Simply right-click on the Version and select "Open in ProdViewer".
 

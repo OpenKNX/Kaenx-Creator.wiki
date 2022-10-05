@@ -44,7 +44,7 @@ So a string with 10 characters will need size 80.
 This will also be the limit in ETS.
 
 ### Enum
-![Text](/OpenKnx/Kaenx-Creator/wiki/Assets/ParameterType_Enumoptions.JPG)  
+![Text](/OpenKnx/Kaenx-Creator/wiki/Assets/ParameterType_EnumOptions.JPG)  
 You can add new EnumItems with the **+** Button.  
 Only the text from **Language** will be displayed in ETS.  
 You can edit the translation by select one EnumItem.  
@@ -65,11 +65,11 @@ So if you have increment=2 and min=1 the user can only enter:
 1, 3, 5, 7, 9, ...  
   
 **UIHint** with UIHint you can change how it will be displayed:  
-**None**
+**None**  
 ![Text](/OpenKnx/Kaenx-Creator/wiki/Assets/ParameterType_NumberNone.JPG)  
 The user can enter manually the number. He can also use buttons to increase or decrease the nummber.  
   
-**Slider**
+**Slider**  
 ![Text](/OpenKnx/Kaenx-Creator/wiki/Assets/ParameterType_NumberSlider.JPG)  
 The user uses a slider to enter the number.  
 Value is displayed above the slider.  
@@ -124,4 +124,4 @@ You can specify the Color Space:
 Color doesn't have a Suffix.  
 
 ## Let's go
-Now we can create our first [Parameter](/OpenKnx/Kaenx-Creator/wiki/Version_ParameterType) or a [Union](/OpenKnx/Kaenx-Creator/wiki/Version_Union).
+Now we can create our first [Parameter](/OpenKnx/Kaenx-Creator/wiki/Version_Parameter) or a [Union](/OpenKnx/Kaenx-Creator/wiki/Version_Union).

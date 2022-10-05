@@ -1,0 +1,33 @@
+![Overview](/OpenKnx/Kaenx-Creator/wiki/Assets/Dynamic_Parameter.JPG)  
+Here you can select the [ParameterRef](/OpenKnx/Kaenx-Creator/wiki/Version_ParameterRef) you want to display.
+  
+## Options
+<table>
+    <tr>
+        <th>Property</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <th align="left">Cell</th>
+        <td>Row and Column if <a href="/OpenKNX/Kaenx-Creator/wiki/Dynamic_ParameterBlock">ParameterBlock</a> Layout is Grid/Table</td>
+    </tr>
+    <tr>
+        <th align="left">Name</th>
+        <td>For internal use only</td>
+    </tr>
+    <tr>
+        <th align="left">Parameter Name</th>
+        <td>Shows the Name of the <a href="/OpenKNX/Kaenx-Creator/wiki/Version_Parameter">Parameter</a> from the <a href="/OpenKNX/Kaenx-Creator/wiki/Version_ParameterRef">ParameterRef</a></td>
+    </tr>
+    <tr>
+        <th align="left">Parameter Ref</th>
+        <td>Select the <a href="/OpenKNX/Kaenx-Creator/wiki/Version_ParameterRef">ParameterRef</a> you want to display</td>
+    </tr>
+    <tr>
+        <th align="left">Parameter (Ref) Text</th>
+        <td>Show the displayed text</td>
+    </tr>
+</table>
+
+## Children
+Parameter can't have children.
