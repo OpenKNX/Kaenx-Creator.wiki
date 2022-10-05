@@ -37,7 +37,7 @@ A Separator separates [Parameters](/OpenKNX/Kaenx-Creator/wiki/Dynamic_Parameter
     </tr>
 </table>
 
-Let's have a look how it looks like in the ETS.
+Let's have a look how it looks like in the ETS.  
 ![ETS](/OpenKNX/Kaenx-Creator/wiki/Assets/Dynamic_Separator_ETS.JPG)  
 You can see 5 Separators:
 |Index|Text|UIHint|
