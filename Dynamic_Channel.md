@@ -7,7 +7,7 @@ It's a good way to group [ComObjects](/OpenKNX/Kaenx-Creator/wiki/Dynamic_ComObj
 In the Image above you can see that the Channel (with display text Channel) has a `+` on the left.  
 Its for collapsing and unfolding the Channel.  
 Let's see it in the Creator Tool:
-![Overview](/OpenKnx/Kaenx-Creator/wiki/Dynamic_Sample1.JPG)  
+![Overview](/OpenKnx/Kaenx-Creator/wiki/Assets/Dynamic_Sample1.JPG)  
 
 ## Options
 <table>

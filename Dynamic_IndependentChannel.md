@@ -4,7 +4,7 @@ You will see the [ParameterBlocks](/OpenKNX/Kaenx-Creator/wiki/Dynamic_Parameter
 
 In the Image above you can see that the ParameterBlock doesn't have a parent Channel.  
 Let's see it in the Creator Tool:
-![Overview](/OpenKnx/Kaenx-Creator/wiki/Dynamic_Sample1.JPG)  
+![Overview](/OpenKnx/Kaenx-Creator/wiki/Assets/Dynamic_Sample1.JPG)  
 
 ## Options
 This Items doesn't have any options.
