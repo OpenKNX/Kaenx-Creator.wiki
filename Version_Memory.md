@@ -1,29 +1,64 @@
-![Overview](/OpenKnx/Kaenx-Creator/wiki/Assets/Memory_Relative.JPG)  
+![Overview](/Assets/Memory_Relative.JPG)  
 This is the view where you can edit memories.
 
-|Property|Description|Hint|
-|----|----|----|
-|**Name**|For internal use only||
-|**Address**|Start address of the memory|Only visible if [MaskVersion](/OpenKnx/Kaenx-Creator/wiki/Other_MaskVersion) uses Absolute|
-|**Automaticly calculate size**|Check if creation tool will calculate size of the memory||
-|**Size**|Enter manually size|  
-|**Order Parameter/.. automaticly**|Check if creation tool will calculate positions of the parameters in this memory.|
-|**Order automaticly even if they have an address**|Creation tool will overwrite old positions.|Check this to use every bit in imported KnxProds|
-|**Offset**|Mostly 0. Specify offset for Memory|Only visible if [MaskVersion](/OpenKnx/Kaenx-Creator/wiki/Other_MaskVersion) uses Relative|
+<table>
+    <tr>
+        <th>Property</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <th align="left">Address</th>
+        <td>Start address of the memory</td>
+    </tr>
+    <tr>
+        <td></td>
+        <td>
+            Only visible if <a href="/OpenKnx/Kaenx-Creator/wiki/Other_MaskVersion">MaskVersion</a> uses Absolute
+        </td>
+    </tr>
+    <tr>
+        <th align="left">Automaticly calculate size</th>
+        <td>Check if creation tool will calculate size of the memory</td>
+    </tr>
+    <tr>
+        <th align="left">Offset</th>
+        <td>Mostly 0. Specify offset for Memory</td>
+    </tr>
+    <tr>
+        <th></th>
+        <td>Only visible if <a href="/OpenKnx/Kaenx-Creator/wiki/Other_MaskVersion">MaskVersion</a> uses Relative</td>
+    </tr>
+    <tr>
+        <th align="left">Order Parameter/.. automaticly</th>
+        <td>Check if creation tool will calculate positions of the parameters in this memory</td>
+    </tr>
+    <tr>
+        <th align="left">Order automaticly even if they have an address</th>
+        <td>Creation tool will overwrite old positions.|Check this to use every bit in imported KnxProds</td>
+    </tr>
+    <tr>
+        <th align="left">Name</th>
+        <td>For internal use only</td>
+    </tr>
+    <tr>
+        <th align="left">Size</th>
+        <td>Enter manually size</td>
+    </tr>
+</table>
 
 ## Heatmap
-![Overview](/OpenKnx/Kaenx-Creator/wiki/Assets/Memory_Heatmap.JPG)  
+![Overview](/Assets/Memory_Heatmap.JPG)  
 You can show how much of your memory is used and by what type. 
 |Color|Used by|
 |----|----|
+|Blue|Used by [Union](/OpenKnx/Kaenx-Creator/wiki/Version_Union)|
+|Brown|ComObjectTable|
 |Gray|This Byte is not in your Memory Range|
 |Green|Free|
 |Red|[Parameter](/OpenKnx/Kaenx-Creator/wiki/Version_Parameter)|
-|Yellow|[Parameter](/OpenKnx/Kaenx-Creator/wiki/Version_Parameter)  but with at least one free bit|
-|Blue|Used by [Union](/OpenKnx/Kaenx-Creator/wiki/Version_Union)|
-|Brown|ComObjectTable|
-|Wine-Red|AssosiationTable|
 |Pink|Used by AddressTable|
+|Wine-Red|AssosiationTable|
+|Yellow|[Parameter](/OpenKnx/Kaenx-Creator/wiki/Version_Parameter)  but with at least one free bit|
 
 ## Let's go
-Now we can create our first [ParameterType](/OpenKnx/Kaenx-Creator/wiki/Version_ParameterType) .
+Now we can create our first [ParameterType](/OpenKnx/Kaenx-Creator/wiki/Version_ParameterType).

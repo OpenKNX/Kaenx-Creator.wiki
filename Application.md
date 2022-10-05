@@ -1,17 +1,40 @@
 ![Overview](/OpenKnx/Kaenx-Creator/wiki/Assets/Application_Overview.JPG)  
 This is the view where you can edit your Application.
 
-**Name:** Only for internal use.  
-**Number:** Has to be unique.  
-> **Please note:** if you want to publish an OpenKNX device you have to reserve an application range. We use 0xA000 to 0xAFFF so we dont conflict with KNX Virtual devices. For more information look [here](https://github.com/OpenKNX/OpenKNX/wiki/Information-about-KnxProd#applicationnumber).
 
-**BCU:** Select your BCU Type.
-> If you develope with OpenKNX and the stack from [thelsing](https://github.com/thelsing/knx) you will have to use one of these:
-TP -> MV-07B0
-IP -> MV-57B0
-RF -> MV-27B0
-IP/TP -> MV-091A
-TP/RF -> MV-2920
+<table>
+    <tr>
+        <th>Property</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <th align="left">BCU</th>
+        <td>Select your BCU Type</td>
+    </tr>
+    <tr>
+        <td></td>
+        <td>
+            If you develope with OpenKNX and the stack from <a href="https://github.com/thelsing/knx">thelsing</a> you will have to use one of these:<br />
+            TP -> MV-07B0<br />
+            IP -> MV-57B0<br />
+            RF -> MV-27B0<br />
+            IP/TP -> MV-091A<br />
+            TP/RF -> MV-2920
+        </td>
+    </tr>
+    <tr>
+        <th align="left">Name</th>
+        <td>For internal use only</td>
+    </tr>
+    <tr>
+        <th align="left">Number</th>
+        <td>Has to be unique</td>
+    </tr>
+    <tr>
+        <th></th>
+        <td><b>Please note:</b> if you want to publish an OpenKNX device you have to reserve an application range. We use 0xA000 to 0xAFFF so we dont conflict with KNX Virtual devices. For more information look <a href="https://github.com/OpenKNX/OpenKNX/wiki/Information-about-KnxProd#applicationnumber">here</a>.</td>
+    </tr>
+</table>
 
 After you selected your BCU/MaskVersion you will see the MemoryType (Relative or Absolute) and your LoadProcedureType (Default, Merged or Product).  
 Before you can add a new Version you **must** select an BCU.  
