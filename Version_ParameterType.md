@@ -19,14 +19,14 @@ A ParameterType describes what your Parameter is, how it will be displayed and i
         <td></td>
         <td>
             Availible are:<br />
-            <a href="/OpenKNX/Kaenx-Creator/wiki/Version_Parameter#text">Text</a><br />
-            <a href="/OpenKNX/Kaenx-Creator/wiki/Version_Parameter#enum">Enum</a><br />
-            <a href="/OpenKNX/Kaenx-Creator/wiki/Version_Parameter#number">Number</a><br />
-            <a href="/OpenKNX/Kaenx-Creator/wiki/Version_Parameter#float">Float</a><br />
-            <a href="/OpenKNX/Kaenx-Creator/wiki/Version_Parameter#picture">Picture</a><br />
-            <a href="/OpenKNX/Kaenx-Creator/wiki/Version_Parameter#none">None</a><br />
-            <a href="/OpenKNX/Kaenx-Creator/wiki/Version_Parameter#ipaddress">IPAddress</a><br />
-            <a href="/OpenKNX/Kaenx-Creator/wiki/Version_Parameter#color">Color</a><br />
+            <a href="/OpenKNX/Kaenx-Creator/wiki/Version_ParameterType#text">Text</a><br />
+            <a href="/OpenKNX/Kaenx-Creator/wiki/Version_ParameterType#enum">Enum</a><br />
+            <a href="/OpenKNX/Kaenx-Creator/wiki/Version_ParameterType#number">Number</a><br />
+            <a href="/OpenKNX/Kaenx-Creator/wiki/Version_ParameterType#float">Float</a><br />
+            <a href="/OpenKNX/Kaenx-Creator/wiki/Version_ParameterType#picture">Picture</a><br />
+            <a href="/OpenKNX/Kaenx-Creator/wiki/Version_ParameterType#none">None</a><br />
+            <a href="/OpenKNX/Kaenx-Creator/wiki/Version_ParameterType#ipaddress">IPAddress</a><br />
+            <a href="/OpenKNX/Kaenx-Creator/wiki/Version_ParameterType#color">Color</a><br />
         </td>
     </tr>
     <tr>
