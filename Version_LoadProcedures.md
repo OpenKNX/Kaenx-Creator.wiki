@@ -104,6 +104,7 @@ it will result in this:
 
 
 ## More Info
+**Choose**  
 You can also use chooses in your LoadProcedure:
 ```XML
 <LoadProcedures>
@@ -123,7 +124,19 @@ You can also use chooses in your LoadProcedure:
 </LoadProcedures>
 ```
 With this technice you can also download only a small part of your application.  
-Like if your device stores custom data (timers, variables the user can change on the device) you can create a parameter and ask the user if he wants to overwrite those settings or keep them.
+Like if your device stores custom data (timers, variables the user can change on the device) you can create a parameter and ask the user if he wants to overwrite those settings or keep them.  
+
+**Messages**  
+Sometimes you need to make sure the device fits the application.  
+You can use LdCtrlCompareProp for example.  
+It reads the [Property](/OpenKNX/Kaenx-Creator/wiki/Other_Property) and compares with the InlineData.  
+If it fails you can also show a customized Message:  
+```XML
+<LdCtrlCompareProp InlineData="00000000000127" ObjIdx="0" PropId="78">
+  <OnError Cause="CompareMismatch" MessageRef="M-00FA_A-0001-01-0000_M-1" />
+</LdCtrlCompareProp>
+```
+See [Message](/OpenKNX/Kaenx-Creator/wiki/Version_Message) for more info.
 
 ## Partial Download
 This requires more to do in the LoadProcedure.  
