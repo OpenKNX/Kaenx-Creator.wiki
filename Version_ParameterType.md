@@ -35,6 +35,15 @@ A ParameterType describes what your Parameter is, how it will be displayed and i
     </tr>
 </table>
 
+```XML
+<ParameterType Id="M-00FA_A-0001-01-0000_PT-text" Name="text">
+    <TypeXXXXX />
+</ParameterType>
+```
+ID: `M-{ManuID}_A-{AppNumber}-{AppVersion}-{AppHash**}_PT-{ParameterTypeName*}`  
+* Must be [Encoded](/OpenKNX/Kaenx-Creator/wiki/Other_Encoding)  
+** Hash will be calculated at signation ([Publish](/OpenKNX/Kaenx-Creator/wiki/Publish)). Just leave it 0000
+
 ## Parameter Types
 
 ### Text
