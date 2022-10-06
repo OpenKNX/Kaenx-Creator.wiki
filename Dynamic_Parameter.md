@@ -12,6 +12,10 @@ Here you can select the [ParameterRef](/OpenKnx/Kaenx-Creator/wiki/Version_Param
         <td>Row and Column if <a href="/OpenKNX/Kaenx-Creator/wiki/Dynamic_ParameterBlock">ParameterBlock</a> Layout is Grid/Table</td>
     </tr>
     <tr>
+        <th align="left">Helptext</th>
+        <td>You can select a <a href="/OpenKNX/Kaenx-Creator/wiki/Version_Helptext">Helptext</a> for this Parameter</td>
+    </tr>
+    <tr>
         <th align="left">Name</th>
         <td>For internal use only</td>
     </tr>

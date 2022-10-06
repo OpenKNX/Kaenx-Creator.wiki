@@ -47,7 +47,7 @@ Let's see it in the Creator Tool:
     </tr>
     <tr>
         <th align="left">Parameter Ref</th>
-        <td>Select a <a href="/OpenKNX/Kaenx-Creator/wiki/Version_Parameter">Parameter</a> where the Text will be displayed.<br/>Can't be used with Text Parameter</td>
+        <td>Select a <a href="/OpenKNX/Kaenx-Creator/wiki/Version_ParameterRef">ParameterRef</a> where the Text will be displayed.<br/>Can't be used with Text Parameter</td>
     </tr>
     <tr>
         <th align="left">Show in ComObjectTree</th>

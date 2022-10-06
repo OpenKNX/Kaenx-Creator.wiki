@@ -42,11 +42,11 @@ Let's have a look how it looks like in the ETS.
 You can see 5 Separators:
 |Index|Text|UIHint|
 |---|---|---|
-|1|With|None|
-|2|Empty|None|
-|3|With|HorizonalRuler|
-|4|With|Information|
-|5|With|Error|
+|1|Separator None|None|
+|2|`Empty`|None|
+|3|Separator HorizontalRuler|HorizonalRuler|
+|4|Separator Information|Information|
+|5|Separator Error|Error|
 
 ## Children
 Separator can't have children.
