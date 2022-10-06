@@ -48,5 +48,11 @@ You can see 5 Separators:
 |4|Separator Information|Information|
 |5|Separator Error|Error|
 
+XML Example
+```XML
+<ParameterSeparator Id="M-00FA_A-0001-01-0000_PS-3" Text="Separator HorizontalRuler" UIHint="HorizontalRuler" />
+<ParameterSeparator Id="M-00FA_A-0001-01-0000_PS-3" TextParameterRefId="M-00FA_A-0001-01-0000_P-1_R-1" />
+```
+
 ## Children
 Separator can't have children.

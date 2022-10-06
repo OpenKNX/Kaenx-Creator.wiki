@@ -39,7 +39,10 @@ With an ComObject you can interact with other devices via the knx bus.
     </tr>
     <tr>
         <th align="left">FunctionText</th>
-        <td>Will be displayed in the <a href="/OpenKNX/Kaenx-Creator/wiki/Other_ComObjectTree">ComObjectTree</a></td>
+        <td>
+            Will be displayed in the <a href="/OpenKNX/Kaenx-Creator/wiki/Other_ComObjectTree">ComObjectTree</a>.<br />
+            Can contain <a href="/OpenKNX/Kaenx-Creator/wiki/Version_Module#arguments">Arguments</a>
+        </td>
     </tr>
     <tr>
         <th align="left">ID</th>
@@ -62,11 +65,14 @@ With an ComObject you can interact with other devices via the knx bus.
     </tr>
     <tr>
         <th align="left">Text</th>
-        <td>Will be displayed in the <a href="/OpenKNX/Kaenx-Creator/wiki/Other_ComObjectTree">ComObjectTree</a></td>
+        <td>
+            Will be displayed in the <a href="/OpenKNX/Kaenx-Creator/wiki/Other_ComObjectTree">ComObjectTree</a>.<br />
+            Can contain <a href="/OpenKNX/Kaenx-Creator/wiki/Version_Module#arguments">Arguments</a>
+        </td>
     </tr>
     <tr>
         <th align="left">Text Parameter</th>
-        <td><a href="/OpenKNX/Kaenx-Creator/wiki/Version_ComObject#textparameter">See below</a></td>
+        <td>Select a <a href="/OpenKNX/Kaenx-Creator/wiki/Version_ParameterRef">ParameterRef</a> for the <a href="/OpenKNX/Kaenx-Creator/wiki/Dynamic_DynamicText">dynamic Text</a></td>
     </tr>
     <tr>
         <th align="left">UID</th>
@@ -92,6 +98,15 @@ Detailed Info can be found here:
 [Knx Blog](https://support.knx.org/hc/de/articles/115003188089-Flags) (German)
 [Knx Blog](https://support.knx.org/hc/en-us/articles/115003188089-Flags) (English)
 
+
+XML Example
+```XML
+<ComObject Id="M-00FA_A-0207-23-E298_MD-1_O-2-0" Name="" Text="Switch {{argChan}}" Number="0" FunctionText="OnOff" ObjectSize="1 Bit" ReadFlag="Disabled" WriteFlag="Enabled" CommunicationFlag="Enabled" TransmitFlag="Disabled" UpdateFlag="Disabled" ReadOnInitFlag="Disabled" DatapointType="DPST-1-1" />
+```
+If Parameter is in Module add Attribute BaseNumber:
+```Xml
+<ComObject [...]  BaseNumber="M-00FA_A-0001-01-0000_MD-1_A-2"/>
+```
 
 ## Let's go
 If you unchecked "generate ComObjectRefs automaticly" start now with [ComObjectRefs](/OpenKNX/Kaenx-Creator/wiki/Version_ComObjectRef).  

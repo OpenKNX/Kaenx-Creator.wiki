@@ -60,5 +60,14 @@ You can show how much of your memory is used and by what type.
 |Wine-Red|AssosiationTable|
 |Yellow|[Parameter](/OpenKNX/Kaenx-Creator/wiki/Version_Parameter)  but with at least one free bit|
 
+
+XML Example
+```XML
+<Code>
+    <RelativeSegment Id="M-00FA_A-0001-01-0000_RS-04-00000" Name="" Size="256" LoadStateMachine="4" Offset="0" />
+    <AbsoluteSegment Id="M-00FA_A-0001-01-0000_AS-4000" Size="256" Address="16384" />
+</Code>
+```
+
 ## Let's go
 Now we can create our first [ParameterType](/OpenKNX/Kaenx-Creator/wiki/Version_ParameterType).

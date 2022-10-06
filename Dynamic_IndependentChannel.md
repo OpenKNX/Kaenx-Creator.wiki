@@ -6,6 +6,13 @@ In the Image above you can see that the ParameterBlock doesn't have a parent Cha
 Let's see it in the Creator Tool:  
 ![Overview](/OpenKNX/Kaenx-Creator/wiki/Assets/Dynamic_Sample1.JPG)  
 
+XML Example
+```XML
+<ChannelIndependentBlock>
+    [...]
+</ChannelIndependentBlock>
+```
+
 ## Options
 This Items doesn't have any options.
 

@@ -76,6 +76,20 @@ The user can edit parameters which control the behavier of your device.
     </tr>
 </table>
 
+XML Example
+```XML
+<Parameters>
+    <Parameter Id="M-00FA_A-0001-01-0000_P-1" Name="staircase" ParameterType="M-00FA_A-0001-01-0000_PT-ParameterType.5FStairCaseTimeout" Text="Staircase Timeout : " Value="0">
+        <Memory CodeSegment="M-00FA_A-0001-01-0000_RS-04-00000" Offset="0" BitOffset="0" />
+    </Parameter>
+</Parameters>
+```
+If you don't want to save it in a Memory just remove the Line.  
+If Parameter is in Module add Attribute BaseOffset:
+```Xml
+<Memory [...] BaseOffset="M-00FA_A-0207-23-E298_MD-1_A-3" /> 
+```
+
 ## Let's go
 If you unchecked "generate ParameterRefs automaticly" start now with [ParameterRefs](/OpenKNX/Kaenx-Creator/wiki/Version_ParameterRef).  
 Otherwise go next with [ComObjects](/OpenKNX/Kaenx-Creator/wiki/Version_ComObject).

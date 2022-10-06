@@ -15,7 +15,7 @@
 * **[General](https://github.com/OpenKNX/Kaenx-Creator/wiki/Version_General)**
 * **[Check](https://github.com/OpenKNX/Kaenx-Creator/wiki/Version_Check)**
 * **[Memory](https://github.com/OpenKNX/Kaenx-Creator/wiki/Version_Memory)**
-* **[Parametertype](https://github.com/OpenKNX/Kaenx-Creator/wiki/Version_ParameterType)**
+* **[ParameterType](https://github.com/OpenKNX/Kaenx-Creator/wiki/Version_ParameterType)**
 * **[Union](https://github.com/OpenKNX/Kaenx-Creator/wiki/Version_Union)**
 * **[Module](https://github.com/OpenKNX/Kaenx-Creator/wiki/Version_Module)**
 * **[Parameter](https://github.com/OpenKNX/Kaenx-Creator/wiki/Version_Parameter)**

@@ -17,6 +17,13 @@ A Choose gives you the ability to control when a [Parameter](/OpenKNX/Kaenx-Crea
     </tr>
 </table>
 
+XML Example
+```XML
+<choose ParamRefId="M-00FA_A-0001-01-0000_P-1_R-1">
+    [...]
+</choose>
+```
+
 ## Children
 You can add following Items:
  - [When](/OpenKNX/Kaenx-Creator/wiki/Dynamic_When)

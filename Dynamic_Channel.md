@@ -33,6 +33,13 @@ Let's see it in the Creator Tool:
     </tr>
 </table>
 
+XML Example
+```XML
+<Channel Name="Generic" Text="" Number="0" Id="M-00FA_A-0001-01-000_CH-0">
+    [...]
+</Channel>
+```
+
 ## Children
 You can add following Items:
  - [ParameterBlock](/OpenKNX/Kaenx-Creator/wiki/Dynamic_ParameterBlock)

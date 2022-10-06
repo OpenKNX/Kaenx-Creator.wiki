@@ -33,5 +33,12 @@ Here you can select the [ParameterRef](/OpenKNX/Kaenx-Creator/wiki/Version_Param
     </tr>
 </table>
 
+XML Example
+```XML
+<ParameterRefRef RefId="M-00FA_A-0001-01-0000_P-1_R-1" />
+<!--If in Module-->
+<ParameterRefRef RefId="M-00FA_A-0001-01-0000_MD-1_P-1_R-1" />
+```
+
 ## Children
 Parameter can't have children.

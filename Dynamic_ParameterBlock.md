@@ -63,6 +63,15 @@ Let's see it in the Creator Tool:
     </tr>
 </table>
 
+XML Example
+```XML
+<ParameterBlock Id="M-00FA_A-0001-01-000_PB-1" Name="pGeneral" Text="Main Block">
+    <ParameterBlock Id="M-00FA_A-0001-01-000_PB-1002" Name="pGeneral" Layout="Table" ParamRefId="M-0083_A-0023-15-3EC1_P-1002_R-1002">
+        [...]
+    </ParameterBlock>
+</ParameterBlock>
+```
+
 ## Children
 You can add following Items:
  - [ParameterBlock](/OpenKNX/Kaenx-Creator/wiki/Dynamic_ParameterBlock)

@@ -25,5 +25,12 @@ Here you can select the [ParameterRef](/OpenKNX/Kaenx-Creator/wiki/Version_Param
     </tr>
 </table>
 
+XML Example
+```XML
+<ComObjectRefRef RefId="M-00FA_A-0001-01-0000_O-1_R-1" />
+<!--If in Module-->
+<ParameterRefRef RefId="M-00FA_A-0001-01-0000_MD-1_O-2-1_R-1" />
+```
+
 ## Children
 ComObject can't have children.

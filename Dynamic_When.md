@@ -76,6 +76,16 @@ A When represents a condition. It will be tested with the [ParameterRef](/OpenKN
     </tr>
 </table>
 
+XML Example
+```XML
+<when default="true">
+    [...]
+</when>
+<when test="&lt;2">
+    [...]
+</when>
+```
+
 ## Children
 You can add following Items:
 If nearest parent is a [ParameterBlock](/OpenKNX/Kaenx-Creator/wiki/Dynamic_ParameterBlock):

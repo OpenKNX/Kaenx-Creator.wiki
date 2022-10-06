@@ -14,5 +14,21 @@ When you make an CatalogItem just uncheck "Element is a category".
 Now you can select the [Hardware](/OpenKNX/Kaenx-Creator/wiki/Hardware)
 But Attention!! The Number of a CatalogItem **has to be** an **Unsigned Interger** (only positive numbers).
 
+XML Example
+```XML
+<Catalog>
+    <CatalogSection Id="M-00FA_CS-PB01" Name="Push button" Number="PB01" VisibleDescription="" DefaultLanguage="en-US">
+        <CatalogItem Id="M-00FA_H-01-1_HP-0001-01-0000_CI-BE06-1" Name="Push Button 6-fold" Number="1" VisibleDescription="Push button 6-fold" ProductRefId="M-00FA_H-01-1_P-BE06" Hardware2ProgramRefId="M-00FA_H-01-1_HP-0001-01-0000" DefaultLanguage="de-DE" />
+    </CatalogSection>
+</Catalog>
+```
+Section ID: `M-{ManuID}_CS-{SectionNumber*}`  
+CatalogItem ID: `M-{ManuID}_H-{HardwareNumber}-{HardwareVersion}]_HP-{AppNumber}-{AppVersion}-{AppHash**}_CI-{ProductOrderNumber}-{CatalogItemNumber}`  
+ProductRef ID: See [Hardware](/OpenKNX/Kaenx-Creator/wiki/Hardware)  
+Hardware2ProgramRef ID: See [Hardware](/OpenKNX/Kaenx-Creator/wiki/Hardware)  
+* Must be [Encoded](/OpenKNX/Kaenx-Creator/wiki/Other_Encoding)  
+** Hash will be calculated at signation ([Publish](/OpenKNX/Kaenx-Creator/wiki/Publish)). Just leave it 0000
+
+
 ## Let's go
 Now let us add a [Hardware](/OpenKNX/Kaenx-Creator/wiki/Hardware).
