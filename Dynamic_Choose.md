@@ -1,4 +1,4 @@
-![Overview](/OpenKnx/Kaenx-Creator/wiki/Assets/Dynamic_Choose.JPG)  
+![Overview](/OpenKNX/Kaenx-Creator/wiki/Assets/Dynamic_Choose.JPG)  
 A Choose gives you the ability to control when a [Parameter](/OpenKNX/Kaenx-Creator/wiki/Dynamic_Parameter) is visible or not.  
   
 ## Options
@@ -19,4 +19,4 @@ A Choose gives you the ability to control when a [Parameter](/OpenKNX/Kaenx-Crea
 
 ## Children
 You can add following Items:
- - [When](/OpenKnx/Kaenx-Creator/wiki/Dynamic_When)
+ - [When](/OpenKNX/Kaenx-Creator/wiki/Dynamic_When)

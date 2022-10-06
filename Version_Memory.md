@@ -1,4 +1,4 @@
-![Overview](/OpenKnx/Kaenx-Creator/wiki/Assets/Memory_Relative.JPG)  
+![Overview](/OpenKNX/Kaenx-Creator/wiki/Assets/Memory_Relative.JPG)  
 This is the view where you can edit memories.
 
 <table>
@@ -13,7 +13,7 @@ This is the view where you can edit memories.
     <tr>
         <td></td>
         <td>
-            Only visible if <a href="/OpenKnx/Kaenx-Creator/wiki/Other_MaskVersion">MaskVersion</a> uses Absolute
+            Only visible if <a href="/OpenKNX/Kaenx-Creator/wiki/Other_MaskVersion">MaskVersion</a> uses Absolute
         </td>
     </tr>
     <tr>
@@ -26,7 +26,7 @@ This is the view where you can edit memories.
     </tr>
     <tr>
         <th></th>
-        <td>Only visible if <a href="/OpenKnx/Kaenx-Creator/wiki/Other_MaskVersion">MaskVersion</a> uses Relative</td>
+        <td>Only visible if <a href="/OpenKNX/Kaenx-Creator/wiki/Other_MaskVersion">MaskVersion</a> uses Relative</td>
     </tr>
     <tr>
         <th align="left">Order Parameter/.. automaticly</th>
@@ -47,18 +47,18 @@ This is the view where you can edit memories.
 </table>
 
 ## Heatmap
-![Overview](/OpenKnx/Kaenx-Creator/wiki/Assets/Memory_Heatmap.JPG)  
+![Overview](/OpenKNX/Kaenx-Creator/wiki/Assets/Memory_Heatmap.JPG)  
 You can show how much of your memory is used and by what type. 
 |Color|Used by|
 |----|----|
-|Blue|Used by [Union](/OpenKnx/Kaenx-Creator/wiki/Version_Union)|
+|Blue|Used by [Union](/OpenKNX/Kaenx-Creator/wiki/Version_Union)|
 |Brown|ComObjectTable|
 |Gray|This Byte is not in your Memory Range|
 |Green|Free|
-|Red|[Parameter](/OpenKnx/Kaenx-Creator/wiki/Version_Parameter)|
+|Red|[Parameter](/OpenKNX/Kaenx-Creator/wiki/Version_Parameter)|
 |Pink|Used by AddressTable|
 |Wine-Red|AssosiationTable|
-|Yellow|[Parameter](/OpenKnx/Kaenx-Creator/wiki/Version_Parameter)  but with at least one free bit|
+|Yellow|[Parameter](/OpenKNX/Kaenx-Creator/wiki/Version_Parameter)  but with at least one free bit|
 
 ## Let's go
-Now we can create our first [ParameterType](/OpenKnx/Kaenx-Creator/wiki/Version_ParameterType).
+Now we can create our first [ParameterType](/OpenKNX/Kaenx-Creator/wiki/Version_ParameterType).

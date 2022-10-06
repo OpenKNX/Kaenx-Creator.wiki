@@ -1,4 +1,4 @@
-![Overview](/OpenKnx/Kaenx-Creator/wiki/Assets/Hardware_Overview.JPG)  
+![Overview](/OpenKNX/Kaenx-Creator/wiki/Assets/Hardware_Overview.JPG)  
 This is the view where you can edit the Catalog.xml.  
 
 ## General
@@ -17,7 +17,7 @@ This is the view where you can edit the Catalog.xml.
     </tr>
     <tr>
         <th align="left">Device has an Applicationprogram</th>
-        <td><a href="/OpenKnx/Kaenx-Creator/wiki/Application">Yes</a> it has otherwise you wouldn't use my tool ;)</td>
+        <td><a href="/OpenKNX/Kaenx-Creator/wiki/Application">Yes</a> it has otherwise you wouldn't use my tool ;)</td>
     </tr>
     <tr>
         <th align="left">Device has a second Applicationprogram</th>
@@ -54,7 +54,7 @@ This is the view where you can edit the Catalog.xml.
 </table>
 
 ## Devices
-![Devices](/OpenKnx/Kaenx-Creator/wiki/Assets/Hardware_Devices.JPG)
+![Devices](/OpenKNX/Kaenx-Creator/wiki/Assets/Hardware_Devices.JPG)
 To add a new Device just select the last row and enter a new Name.  
 Text and Description will be displayes on import an in the ETS Catalog.  
 <table>
@@ -68,14 +68,14 @@ Text and Description will be displayes on import an in the ETS Catalog.
     </tr>
     <tr>
         <th align="left">Ordernumber</th>
-        <td>Has to be unique. It has nothing to do with <a href="/OpenKnx/Kaenx-Creator/wiki/Other_Properties">PID_PROPERTY</a></td>
+        <td>Has to be unique. It has nothing to do with <a href="/OpenKNX/Kaenx-Creator/wiki/Other_Properties">PID_PROPERTY</a></td>
     </tr>
 </table>
 
 ## Applications
-![Devices](/OpenKnx/Kaenx-Creator/wiki/Assets/Hardware_Applications.JPG)  
-Simply select an [Application](/OpenKnx/Kaenx-Creator/wiki/Application) which is supported by this Hardware.
-> Versions can be selected when you [publish](/OpenKnx/Kaenx-Creator/wiki/Publish) your [Application](/OpenKnx/Kaenx-Creator/wiki/Application)
+![Devices](/OpenKNX/Kaenx-Creator/wiki/Assets/Hardware_Applications.JPG)  
+Simply select an [Application](/OpenKNX/Kaenx-Creator/wiki/Application) which is supported by this Hardware.
+> Versions can be selected when you [publish](/OpenKNX/Kaenx-Creator/wiki/Publish) your [Application](/OpenKNX/Kaenx-Creator/wiki/Application)
 
 ## Let's go
-Now we can start adding an [Application](/OpenKnx/Kaenx-Creator/wiki/Application).
+Now we can start adding an [Application](/OpenKNX/Kaenx-Creator/wiki/Application).

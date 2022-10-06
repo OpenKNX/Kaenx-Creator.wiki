@@ -1,4 +1,4 @@
-![Overview](/OpenKnx/Kaenx-Creator/wiki/Assets/Parameter_Overview.JPG)  
+![Overview](/OpenKNX/Kaenx-Creator/wiki/Assets/Parameter_Overview.JPG)  
 This is the view where you can edit your Parameters.  
 The user can edit parameters which control the behavier of your device.
 

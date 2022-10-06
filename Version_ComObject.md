@@ -1,4 +1,4 @@
-![Overview](/OpenKnx/Kaenx-Creator/wiki/Assets/ComObject_Overview.JPG)  
+![Overview](/OpenKNX/Kaenx-Creator/wiki/Assets/ComObject_Overview.JPG)  
 This is the view where you can edit your ComObjects.  
 With an ComObject you can interact with other devices via the knx bus.
 

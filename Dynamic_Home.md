@@ -1,4 +1,4 @@
-![Overview](/OpenKnx/Kaenx-Creator/wiki/Assets/Dynamic_Overview.JPG)  
+![Overview](/OpenKNX/Kaenx-Creator/wiki/Assets/Dynamic_Overview.JPG)  
 This is the view where you can edit your Dynamic Part.  
 Here you can define where and when a Parameter is visible.  
 

@@ -1,4 +1,4 @@
-![Overview](/OpenKnx/Kaenx-Creator/wiki/Assets/Application_Overview.JPG)  
+![Overview](/OpenKNX/Kaenx-Creator/wiki/Assets/Application_Overview.JPG)  
 This is the view where you can edit your Application.
 
 
@@ -43,16 +43,16 @@ And after you added one or more Versions you can't change the BCU anymore.
 You will also have to delete all memories where no parameters are stored and change "Type" to 1.
 
 ## Open Version
-![Version](/OpenKnx/Kaenx-Creator/wiki/Assets/Application_Version.JPG)  
+![Version](/OpenKNX/Kaenx-Creator/wiki/Assets/Application_Version.JPG)  
 To open a Version select it in the list.  
 Now you will see a new Tab at the top. 
 You can edit your version there.
 
 ## Open ProdViewer
-![Version](/OpenKnx/Kaenx-Creator/wiki/Assets/Application_ProdViewer.JPG)  
-You can simply view your [dynamic](/OpenKNX/Kaenx-Creator/wiki/Dynamic_Home) Application in the [ProdViewer](/OpenKnx/Kaenx-Creator/wiki/Version_ProdViewer).  
+![Version](/OpenKNX/Kaenx-Creator/wiki/Assets/Application_ProdViewer.JPG)  
+You can simply view your [dynamic](/OpenKNX/Kaenx-Creator/wiki/Dynamic_Home) Application in the [ProdViewer](/OpenKNX/Kaenx-Creator/wiki/Version_ProdViewer).  
 So you don't have to import every little change in to ETS.  
 Simply right-click on the Version and select "Open in ProdViewer".
 
 ## Let's go
-Let's head over to our new created [ApplicationVersion](/OpenKnx/Kaenx-Creator/wiki/Version_General)
+Let's head over to our new created [ApplicationVersion](/OpenKNX/Kaenx-Creator/wiki/Version_General)

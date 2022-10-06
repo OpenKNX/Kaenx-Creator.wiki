@@ -1,4 +1,4 @@
-![Overview](/OpenKnx/Kaenx-Creator/wiki/Assets/Dynamic_When.JPG)  
+![Overview](/OpenKNX/Kaenx-Creator/wiki/Assets/Dynamic_When.JPG)  
 A When represents a condition. It will be tested with the [ParameterRef](/OpenKNX/Kaenx-Creator/wiki/Version_ParameterRef) of the [Choose](/OpenKNX/Kaenx-Creator/wiki/Dynamic_Choose) above.  
   
 ## Options
@@ -78,17 +78,17 @@ A When represents a condition. It will be tested with the [ParameterRef](/OpenKN
 
 ## Children
 You can add following Items:
-If nearest parent is a [ParameterBlock](/OpenKnx/Kaenx-Creator/wiki/Dynamic_ParameterBlock):
- - [ParameterBlock](/OpenKnx/Kaenx-Creator/wiki/Dynamic_ParameterBlock)  
- - [Module](/OpenKnx/Kaenx-Creator/wiki/Dynamic_Module)  
- - [Choose](/OpenKnx/Kaenx-Creator/wiki/Dynamic_Choose)  
- - [Parameter](/OpenKnx/Kaenx-Creator/wiki/Dynamic_Parameter) 
- - [ComObject](/OpenKnx/Kaenx-Creator/wiki/Dynamic_ComObject) 
- - [Separator](/OpenKnx/Kaenx-Creator/wiki/Dynamic_Separator) 
- - [Button](/OpenKnx/Kaenx-Creator/wiki/Dynamic_Button) 
+If nearest parent is a [ParameterBlock](/OpenKNX/Kaenx-Creator/wiki/Dynamic_ParameterBlock):
+ - [ParameterBlock](/OpenKNX/Kaenx-Creator/wiki/Dynamic_ParameterBlock)  
+ - [Module](/OpenKNX/Kaenx-Creator/wiki/Dynamic_Module)  
+ - [Choose](/OpenKNX/Kaenx-Creator/wiki/Dynamic_Choose)  
+ - [Parameter](/OpenKNX/Kaenx-Creator/wiki/Dynamic_Parameter) 
+ - [ComObject](/OpenKNX/Kaenx-Creator/wiki/Dynamic_ComObject) 
+ - [Separator](/OpenKNX/Kaenx-Creator/wiki/Dynamic_Separator) 
+ - [Button](/OpenKNX/Kaenx-Creator/wiki/Dynamic_Button) 
 
  
-If nearest parent is a [Channel](/OpenKnx/Kaenx-Creator/wiki/Dynamic_Channel) or [IndependentChannel](/OpenKnx/Kaenx-Creator/wiki/Dynamic_IndependentChannel):
- - [ParameterBlock](/OpenKnx/Kaenx-Creator/wiki/Dynamic_ParameterBlock)  
- - [Choose](/OpenKnx/Kaenx-Creator/wiki/Dynamic_Choose)  
- - [ComObject](/OpenKnx/Kaenx-Creator/wiki/Dynamic_ComObject) 
+If nearest parent is a [Channel](/OpenKNX/Kaenx-Creator/wiki/Dynamic_Channel) or [IndependentChannel](/OpenKNX/Kaenx-Creator/wiki/Dynamic_IndependentChannel):
+ - [ParameterBlock](/OpenKNX/Kaenx-Creator/wiki/Dynamic_ParameterBlock)  
+ - [Choose](/OpenKNX/Kaenx-Creator/wiki/Dynamic_Choose)  
+ - [ComObject](/OpenKNX/Kaenx-Creator/wiki/Dynamic_ComObject) 

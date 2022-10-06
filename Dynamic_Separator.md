@@ -1,4 +1,4 @@
-![Overview](/OpenKnx/Kaenx-Creator/wiki/Assets/Dynamic_Separator.JPG)  
+![Overview](/OpenKNX/Kaenx-Creator/wiki/Assets/Dynamic_Separator.JPG)  
 A Separator separates [Parameters](/OpenKNX/Kaenx-Creator/wiki/Dynamic_Parameter).
   
 ## Options

@@ -1,5 +1,5 @@
-![Overview](/OpenKnx/Kaenx-Creator/wiki/Assets/Dynamic_Parameter.JPG)  
-Here you can select the [ParameterRef](/OpenKnx/Kaenx-Creator/wiki/Version_ParameterRef) you want to display.
+![Overview](/OpenKNX/Kaenx-Creator/wiki/Assets/Dynamic_Parameter.JPG)  
+Here you can select the [ParameterRef](/OpenKNX/Kaenx-Creator/wiki/Version_ParameterRef) you want to display.
   
 ## Options
 <table>

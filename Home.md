@@ -13,7 +13,7 @@ Each KnxProd has this Files:
 
 
 ##### knx_master.xml
-This file contains all [Manufacturers](/OpenKnx/Kaenx-Creator/wiki/ManufacturerId), [DatapointTypes](/OpenKnx/Kaenx-Creator/wiki/Other_DatapointTypes), [MaskVersions](/OpenKnx/Kaenx-Creator/wiki/Other_MaskVersion), InterfaceObject/PropertyIndex for [Properties](/OpenKnx/Kaenx-Creator/wiki/Other_Properties) and many more information.  
+This file contains all [Manufacturers](/OpenKNX/Kaenx-Creator/wiki/ManufacturerId), [DatapointTypes](/OpenKNX/Kaenx-Creator/wiki/Other_DatapointTypes), [MaskVersions](/OpenKNX/Kaenx-Creator/wiki/Other_MaskVersion), InterfaceObject/PropertyIndex for [Properties](/OpenKNX/Kaenx-Creator/wiki/Other_Properties) and many more information.  
 
 
 ##### M-XXXX.signature
@@ -21,21 +21,21 @@ The signature file is used by the ETS tu ensure only official and not modified K
 There are a lot of programs which can sign a folder with the files so you can import your own created KnxProds.
 
 ##### M-XXXX/ (Folder)
-Since a KnxProd can contain multiple Manufacturer each has an own folder with its [ManufacturerId](/OpenKnx/Kaenx-Creator/wiki/ManufacturerId).  
-It contains [Catalog](/OpenKnx/Kaenx-Creator/wiki/Catalog), [Hardware](/OpenKnx/Kaenx-Creator/wiki/Hardware) and [Application](/OpenKnx/Kaenx-Creator/wiki/Application) files.
+Since a KnxProd can contain multiple Manufacturer each has an own folder with its [ManufacturerId](/OpenKNX/Kaenx-Creator/wiki/ManufacturerId).  
+It contains [Catalog](/OpenKNX/Kaenx-Creator/wiki/Catalog), [Hardware](/OpenKNX/Kaenx-Creator/wiki/Hardware) and [Application](/OpenKNX/Kaenx-Creator/wiki/Application) files.
 
 ##### M-XXXX/Catalog.xml
-Here are all [CatalogSections](/OpenKnx/Kaenx-Creator/wiki/Catalog#catalogsection) and [CatalogItems](/OpenKnx/Kaenx-Creator/wiki/Catalog#catalogitem).  
+Here are all [CatalogSections](/OpenKNX/Kaenx-Creator/wiki/Catalog#catalogsection) and [CatalogItems](/OpenKNX/Kaenx-Creator/wiki/Catalog#catalogitem).  
 They will be displayed in the ETS Catalog to filter Manufacturer or Categories (Sensors, Actors, Gateway, etc.).  
 
 ##### M-XXXX/M-XXXX_A-XXXX-XX-XXXX.xml
-For each [Application](/OpenKnx/Kaenx-Creator/wiki/Version_General) in the KnxProd there is an xml file which contains the parameters, comobjects and oll other stuff.  
+For each [Application](/OpenKNX/Kaenx-Creator/wiki/Version_General) in the KnxProd there is an xml file which contains the parameters, comobjects and oll other stuff.  
 The pattern for the Id is: M-[ManuId]_A-[ApplicationNumber]-[ApplicationVersion]-[ApplicationHash]. 
 The ApplicationHash is calculated when published so don't worry about that.
   
 
 ## Connection between all
-To understand the KnxProd let us start with a diagrim which shows the relation between [Catalog](/OpenKnx/Kaenx-Creator/wiki/Catalog), [Hardware](/OpenKnx/Kaenx-Creator/wiki/Hardware), [Product](/OpenKnx/Kaenx-Creator/wiki/Hardware#devices), [Application](/OpenKnx/Kaenx-Creator/wiki/Application).
+To understand the KnxProd let us start with a diagrim which shows the relation between [Catalog](/OpenKNX/Kaenx-Creator/wiki/Catalog), [Hardware](/OpenKNX/Kaenx-Creator/wiki/Hardware), [Product](/OpenKNX/Kaenx-Creator/wiki/Hardware#devices), [Application](/OpenKNX/Kaenx-Creator/wiki/Application).
 
 ```mermaid
 graph TD
@@ -48,12 +48,12 @@ graph TD
     G --> |1-n| F
 ```
 It starts with the Catalog. The Catalog will be displayes by teh ETS to filter Manufacturer or categories.  
-Each category is a [CatalogSection](/OpenKnx/Kaenx-Creator/wiki/Catalog#catalogsection).  
-A Section can contain more [CatalogSections](/OpenKnx/Kaenx-Creator/wiki/Catalog#catalogsection) or one or more [CatalogItems](/OpenKnx/Kaenx-Creator/wiki/Catalog#catalogitem).  
-A [CatalogItem](/OpenKnx/Kaenx-Creator/wiki/Catalog#catalogitem) will be displayed by the ETS when you want to import a Product in your Project or when you want to import a new KnxProd.  
-The [CatalogItem](/OpenKnx/Kaenx-Creator/wiki/Catalog#catalogitem) points to a Hardware (in the Hardware.xml) and a specific ApplicationVersion.  
+Each category is a [CatalogSection](/OpenKNX/Kaenx-Creator/wiki/Catalog#catalogsection).  
+A Section can contain more [CatalogSections](/OpenKNX/Kaenx-Creator/wiki/Catalog#catalogsection) or one or more [CatalogItems](/OpenKNX/Kaenx-Creator/wiki/Catalog#catalogitem).  
+A [CatalogItem](/OpenKNX/Kaenx-Creator/wiki/Catalog#catalogitem) will be displayed by the ETS when you want to import a Product in your Project or when you want to import a new KnxProd.  
+The [CatalogItem](/OpenKNX/Kaenx-Creator/wiki/Catalog#catalogitem) points to a Hardware (in the Hardware.xml) and a specific ApplicationVersion.  
   
-Each Hardware can have multiple [Products](/OpenKnx/Kaenx-Creator/wiki/Hardware#devices) and ApplicationPrograms.
+Each Hardware can have multiple [Products](/OpenKNX/Kaenx-Creator/wiki/Hardware#devices) and ApplicationPrograms.
 
 ## Let's get started
-Since we know now what a KnxProd contains let's start with [General Information](/OpenKnx/Kaenx-Creator/wiki/General).
+Since we know now what a KnxProd contains let's start with [General Information](/OpenKNX/Kaenx-Creator/wiki/General).

@@ -1,4 +1,4 @@
-![Overview](/OpenKnx/Kaenx-Creator/wiki/Assets/Dynamic_Sample1_ETS.JPG)  
+![Overview](/OpenKNX/Kaenx-Creator/wiki/Assets/Dynamic_Sample1_ETS.JPG)  
 A Channel groups [ParameterBlocks](/OpenKNX/Kaenx-Creator/wiki/Dynamic_ParameterBlock).  
 Only the first Channel will be visible.  
 All other Channels will only be seen in the [ComObjectTree](/OpenKNX/Kaenx-Creator/wiki/Other_ComObjectTree).  
@@ -7,7 +7,7 @@ It's a good way to group [ComObjects](/OpenKNX/Kaenx-Creator/wiki/Dynamic_ComObj
 In the Image above you can see that the Channel (with display text Channel) has a `+` on the left.  
 Its for collapsing and unfolding the Channel.  
 Let's see it in the Creator Tool:  
-![Overview](/OpenKnx/Kaenx-Creator/wiki/Assets/Dynamic_Sample1.JPG)  
+![Overview](/OpenKNX/Kaenx-Creator/wiki/Assets/Dynamic_Sample1.JPG)  
 
 ## Options
 <table>
@@ -35,7 +35,7 @@ Let's see it in the Creator Tool:
 
 ## Children
 You can add following Items:
- - [ParameterBlock](/OpenKnx/Kaenx-Creator/wiki/Dynamic_ParameterBlock)
- - [Choose](/OpenKnx/Kaenx-Creator/wiki/Dynamic_Choose)
- - [Module](/OpenKnx/Kaenx-Creator/wiki/Dynamic_Module)
- - [ComObject](/OpenKnx/Kaenx-Creator/wiki/Dynamic_ComObject)
+ - [ParameterBlock](/OpenKNX/Kaenx-Creator/wiki/Dynamic_ParameterBlock)
+ - [Choose](/OpenKNX/Kaenx-Creator/wiki/Dynamic_Choose)
+ - [Module](/OpenKNX/Kaenx-Creator/wiki/Dynamic_Module)
+ - [ComObject](/OpenKNX/Kaenx-Creator/wiki/Dynamic_ComObject)

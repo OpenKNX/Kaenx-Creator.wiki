@@ -1,12 +1,12 @@
-![Overview](/OpenKnx/Kaenx-Creator/wiki/Assets/Dynamic_Sample1_ETS.JPG)  
+![Overview](/OpenKNX/Kaenx-Creator/wiki/Assets/Dynamic_Sample1_ETS.JPG)  
 A ParameterBlock groups [Parameter](/OpenKNX/Kaenx-Creator/wiki/Dynamic_Parameter).  
   
 ParameterBlocks can be nested.  
-![Overview](/OpenKnx/Kaenx-Creator/wiki/Assets/Dynamic_Sample2_ETS.JPG)  
+![Overview](/OpenKNX/Kaenx-Creator/wiki/Assets/Dynamic_Sample2_ETS.JPG)  
 
 In the Image above you can see that the ParameterBlock has a `-` on the left. Its for collapsing and unfolding the Channel.  
 Let's see it in the Creator Tool:  
-![Overview](/OpenKnx/Kaenx-Creator/wiki/Assets/Dynamic_Sample2.JPG)  
+![Overview](/OpenKNX/Kaenx-Creator/wiki/Assets/Dynamic_Sample2.JPG)  
 
 ## Options
 <table>
@@ -65,12 +65,12 @@ Let's see it in the Creator Tool:
 
 ## Children
 You can add following Items:
- - [ParameterBlock](/OpenKnx/Kaenx-Creator/wiki/Dynamic_ParameterBlock)
- - [Channel](/OpenKnx/Kaenx-Creator/wiki/Dynamic_Channel)
- - [Choose](/OpenKnx/Kaenx-Creator/wiki/Dynamic_Choose)
- - [Module](/OpenKnx/Kaenx-Creator/wiki/Dynamic_Module)
- - [Parameter](/OpenKnx/Kaenx-Creator/wiki/Dynamic_Parameter)
- - [ComObject](/OpenKnx/Kaenx-Creator/wiki/Dynamic_ComObject)
- - [Separator](/OpenKnx/Kaenx-Creator/wiki/Dynamic_Separator)
- - [Assign](/OpenKnx/Kaenx-Creator/wiki/Dynamic_Assign)
- - [Button](/OpenKnx/Kaenx-Creator/wiki/Dynamic_Button)
+ - [ParameterBlock](/OpenKNX/Kaenx-Creator/wiki/Dynamic_ParameterBlock)
+ - [Channel](/OpenKNX/Kaenx-Creator/wiki/Dynamic_Channel)
+ - [Choose](/OpenKNX/Kaenx-Creator/wiki/Dynamic_Choose)
+ - [Module](/OpenKNX/Kaenx-Creator/wiki/Dynamic_Module)
+ - [Parameter](/OpenKNX/Kaenx-Creator/wiki/Dynamic_Parameter)
+ - [ComObject](/OpenKNX/Kaenx-Creator/wiki/Dynamic_ComObject)
+ - [Separator](/OpenKNX/Kaenx-Creator/wiki/Dynamic_Separator)
+ - [Assign](/OpenKNX/Kaenx-Creator/wiki/Dynamic_Assign)
+ - [Button](/OpenKNX/Kaenx-Creator/wiki/Dynamic_Button)
