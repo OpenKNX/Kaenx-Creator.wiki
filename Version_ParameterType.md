@@ -18,7 +18,7 @@ A ParameterType describes what your Parameter is, how it will be displayed and i
     <tr>
         <td></td>
         <td>
-            Availible are:<br />
+            Availible types:<br />
             <a href="/OpenKNX/Kaenx-Creator/wiki/Version_ParameterType#text">Text</a><br />
             <a href="/OpenKNX/Kaenx-Creator/wiki/Version_ParameterType#enum">Enum</a><br />
             <a href="/OpenKNX/Kaenx-Creator/wiki/Version_ParameterType#number">Number</a><br />
@@ -41,7 +41,7 @@ A ParameterType describes what your Parameter is, how it will be displayed and i
 </ParameterType>
 ```
 ID: `M-{ManuID}_A-{AppNumber}-{AppVersion}-{AppHash**}_PT-{ParameterTypeName*}`  
-* Must be [Encoded](/OpenKNX/Kaenx-Creator/wiki/Other_Encoding)  
+\* Must be [Encoded](/OpenKNX/Kaenx-Creator/wiki/Other_Encoding)  
 ** Hash will be calculated at signation ([Publish](/OpenKNX/Kaenx-Creator/wiki/Publish)). Just leave it 0000
 
 ## Parameter Types
@@ -127,7 +127,7 @@ Here you can select the Picture you added in the [Baggage](/OpenKNX/Kaenx-Creato
   
 ![Text](/OpenKNX/Kaenx-Creator/wiki/Assets/ParameterType_Picture.JPG)  
 The Picture doesn't have a Suffixtext.  
-It will maximise to the size of a textbox.  
+It will maximise to the width of a textbox.  
 If the Picture is smaller you can also add an alignment (Left, Center, Right). *not implemented yet*  
 
 XML Example

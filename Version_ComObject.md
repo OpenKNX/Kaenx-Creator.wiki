@@ -90,12 +90,12 @@ Each ComObject has 6 Flags you can set and control it's behavior.
 |Write|ComObject can be writted by the bus.<br/>It will therefor answer a GroupValueWriteRequest with an Ack and handle the received value.|
 |Transmit|ComObject will send a GroupValueWriteRequest when the value has been set.|
 |Update|ComObject will handle a GroupValueReadResponse and update it's value to it.<br/>(Example: Hearing GroupAddress for Status)|
-|Read on Init|ComObject will send a GroupValuereadRequest when the device starts.|
+|Read on Init|ComObject will send a GroupValueReadRequest when the device starts.|
 
 Detailed Info can be found here:  
 [Timberwolf Forum](https://forum.timberwolf.io/app.php/kb/viewarticle?a=122) (German)  
 [Knx User Forum](https://knx-user-forum.de/forum/öffentlicher-bereich/knx-eib-forum/knx-einsteiger/1640400-hilfe-zu-ga-senden-datentyp-flags) (German)  
-[Knx Blog](https://support.knx.org/hc/de/articles/115003188089-Flags) (German)
+[Knx Blog](https://support.knx.org/hc/de/articles/115003188089-Flags) (German)  
 [Knx Blog](https://support.knx.org/hc/en-us/articles/115003188089-Flags) (English)
 
 

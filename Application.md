@@ -44,7 +44,7 @@ You will also have to delete all memories where no parameters are stored and cha
 
 ## Open Version
 ![Version](/OpenKNX/Kaenx-Creator/wiki/Assets/Application_Version.JPG)  
-To open a Version select it in the list.  
+To open a Version right click on it in the list and click "Open".  
 Now you will see a new Tab at the top. 
 You can edit your version there.
 

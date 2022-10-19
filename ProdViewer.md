@@ -1,5 +1,5 @@
-![Overview](/OpenKNX/Kaenx-Creator/wiki/Assets/Application_Overview.JPG)  
-This is the view where you can show how the ETS renders your [Application](/OpenKNX/Kaenx-Creator/wiki/Application)
+![Overview](/OpenKNX/Kaenx-Creator/wiki/Assets/ProdViewer.JPG)  
+This is the view where you can show how the ETS renders your [Application](/OpenKNX/Kaenx-Creator/wiki/Application).
 
 ## Channels/Blocks
 On the left side you will find all [Channel](/OpenKNX/Kaenx-Creator/wiki/Dynamic_Channel)/[ParameterBlocks](/OpenKNX/Kaenx-Creator/wiki/Dynamic_ParameterBlock) from the KnxProd.  

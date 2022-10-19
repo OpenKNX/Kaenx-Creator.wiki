@@ -2,7 +2,7 @@
 An IndependentChannel won't be displayed.  
 You will see the [ParameterBlocks](/OpenKNX/Kaenx-Creator/wiki/Dynamic_ParameterBlock) underneath it. 
 
-In the Image above you can see that the ParameterBlock doesn't have a parent Channel.  
+In the Image above you can see that the ParameterBlock "Main" doesn't have a parent Channel.  
 Let's see it in the Creator Tool:  
 ![Overview](/OpenKNX/Kaenx-Creator/wiki/Assets/Dynamic_Sample1.JPG)  
 

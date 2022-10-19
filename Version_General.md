@@ -11,12 +11,6 @@ This is the view where you can edit all general information of your Version.
         <td>Check if you want to use <a href="/OpenKNX/Kaenx-Creator/wiki/Version_Helptext">Helptexts</a></td>
     </tr>
     <tr>
-        <td></td>
-        <td>
-            <a href="/OpenKNX/Kaenx-Creator/wiki/Version_Union">Unions</a> can store multiple <a href="/OpenKNX/Kaenx-Creator/wiki/Version_Parameter">Parameters</a>. Only <b>one</b> <a href="/OpenKNX/Kaenx-Creator/wiki/Version_Parameter">Parameter</a> can be active at the same time in the <a href="/OpenKNX/Kaenx-Creator/wiki/Version_Union">Union</a>. You can also select a default if no <a href="/OpenKNX/Kaenx-Creator/wiki/Version_Parameter">Parameter</a> is active.
-        </td>
-    </tr>
-    <tr>
         <th align="left">Activate Messages</th>
         <td>Check if you want to use <a href="/OpenKNX/Kaenx-Creator/wiki/Version_Messages">Messages</a></td>
     </tr>
@@ -45,7 +39,7 @@ This is the view where you can edit all general information of your Version.
         <td>
             View depends on <a href="/OpenKNX/Kaenx-Creator/wiki/Other_MaskVersion">MaskVersion</a>.<br />
             Memory and Offset is visible to Absoulte only.<br />
-            Offset is visivle to Relative only.
+            Offset is visible to Relative only.
         </td>
     </tr>
     <tr>
@@ -94,7 +88,7 @@ This is the view where you can edit all general information of your Version.
     </tr>
     <tr>
         <th align="left">Version</th>
-        <td>Versionnumber of your Version|</td>
+        <td>Versionnumber of your Version</td>
     </tr>
     <tr>
         <td></td>

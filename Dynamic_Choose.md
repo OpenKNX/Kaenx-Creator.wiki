@@ -13,7 +13,7 @@ A Choose gives you the ability to control when a [Parameter](/OpenKNX/Kaenx-Crea
     </tr>
     <tr>
         <th align="left">Parameter Ref</th>
-        <td>Select a <a href="/OpenKNX/Kaenx-Creator/wiki/Version_ParameterRef">ParameterRef</a>. It's value will be tested against the conditions (<a href="/OpenKNX/Kaenx-Creator/wiki/Dynamic_When">When</a>).</td>
+        <td>Select a <a href="/OpenKNX/Kaenx-Creator/wiki/Version_ParameterRef">ParameterRef</a>. It's value will be evaluated against the conditions (<a href="/OpenKNX/Kaenx-Creator/wiki/Dynamic_When">When</a>).</td>
     </tr>
 </table>
 

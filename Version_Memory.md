@@ -34,7 +34,7 @@ This is the view where you can edit memories.
     </tr>
     <tr>
         <th align="left">Order automaticly even if they have an address</th>
-        <td>Creation tool will overwrite old positions.|Check this to use every bit in imported KnxProds</td>
+        <td>Creation tool will overwrite old positions. Check this to use every bit in imported KnxProds</td>
     </tr>
     <tr>
         <th align="left">Name</th>
@@ -42,7 +42,7 @@ This is the view where you can edit memories.
     </tr>
     <tr>
         <th align="left">Size</th>
-        <td>Enter manually size</td>
+        <td>Enter size manually</td>
     </tr>
 </table>
 
