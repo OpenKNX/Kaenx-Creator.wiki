@@ -59,5 +59,4 @@ If you export to namespace >= 20 the zip will be added as [Baggage](/OpenKNX/Kae
 If you export to namespace == 14 only the filename is the value for `ContextHelpFile`.
 
 ## Let's go
-If you unchecked "generate ParameterRefs automaticly" start now with [ParameterRefs](/OpenKNX/Kaenx-Creator/wiki/Version_ParameterRef).  
-Otherwise go next with [ComObjects](/OpenKNX/Kaenx-Creator/wiki/Version_ComObject).
+Next we can start with [Dynamic](/OpenKNX/Kaenx-Creator/wiki/Dynamic_Home).
