@@ -26,7 +26,7 @@ Section ID: `M-{ManuID}_CS-{SectionNumber*}`
 CatalogItem ID: `M-{ManuID}_H-{HardwareNumber}-{HardwareVersion}]_HP-{AppNumber}-{AppVersion}-{AppHash**}_CI-{ProductOrderNumber}-{CatalogItemNumber}`  
 ProductRef ID: See [Hardware](/OpenKNX/Kaenx-Creator/wiki/Hardware)  
 Hardware2ProgramRef ID: See [Hardware](/OpenKNX/Kaenx-Creator/wiki/Hardware)  
-* Must be [Encoded](/OpenKNX/Kaenx-Creator/wiki/Other_Encoding)  
+\* Must be [Encoded](/OpenKNX/Kaenx-Creator/wiki/Other_Encoding)  
 ** Hash will be calculated at signation ([Publish](/OpenKNX/Kaenx-Creator/wiki/Publish)). Just leave it 0000
 
 

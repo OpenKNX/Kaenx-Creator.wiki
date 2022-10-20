@@ -100,7 +100,7 @@ z = AppVersion decimal
 Hardware ID: `M-{ManuID}_H-{HardwareSerial}-{HardwareVersion}`  
 Product ID: `M-{ManuID}_H-{HardwareSerial}-{HardwareVersion}_P-{OrderNumber*}`  
 Hardware2Program ID: `M-{ManuID}_H-{HardwareSerial}-{HardwareVersion}_HP-{AppNumber}-{AppVersion}-{AppHash**}`  
-* Must be [Encoded](/OpenKNX/Kaenx-Creator/wiki/Other_Encoding)  
+\* Must be [Encoded](/OpenKNX/Kaenx-Creator/wiki/Other_Encoding)  
 ** Hash will be calculated at signation ([Publish](/OpenKNX/Kaenx-Creator/wiki/Publish)). Just leave it 0000
 
 ## Let's go
