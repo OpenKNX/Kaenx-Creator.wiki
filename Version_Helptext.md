@@ -46,7 +46,8 @@ List (list elements requires a leading blank line and a space between * and text
 * list item 2
 * list item 3
 ```
-> **Note:** Add a new line between list header and items.
+> **Note:** Add a new line between list header and items.  
+
 ![Overview](/OpenKNX/Kaenx-Creator/wiki/Assets/Helptext_ETS.JPG)  
 
 ## XML
