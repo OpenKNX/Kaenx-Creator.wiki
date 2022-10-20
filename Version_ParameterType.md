@@ -126,7 +126,6 @@ XML Example
 Here you can select the Picture you added in the [Baggage](/OpenKNX/Kaenx-Creator/wiki/Baggages) Section.  
   
 ![Text](/OpenKNX/Kaenx-Creator/wiki/Assets/ParameterType_Picture.JPG)  
-The Picture doesn't have a Suffixtext.  
 It will maximise to the width of a textbox.  
 If the Picture is smaller you can also add an alignment (Left, Center, Right). *not implemented yet*  
 
