@@ -16,6 +16,10 @@ Here you can select the [ParameterRef](/OpenKNX/Kaenx-Creator/wiki/Version_Param
         <td>You can select a <a href="/OpenKNX/Kaenx-Creator/wiki/Version_Helptext">Helptext</a> for this Parameter</td>
     </tr>
     <tr>
+        <th align="left">Icon</th>
+        <td>Select the <a href="/OpenKNX/Kaenx-Creator/wiki/Icons">Icon</a> which will be displayed on the left</td>
+    </tr>
+    <tr>
         <th align="left">Name</th>
         <td>For internal use only</td>
     </tr>

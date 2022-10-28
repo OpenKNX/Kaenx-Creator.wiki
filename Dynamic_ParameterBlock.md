@@ -27,6 +27,10 @@ Let's see it in the Creator Tool:
         </td>
     </tr>
     <tr>
+        <th align="left">Icon</th>
+        <td>Select the <a href="/OpenKNX/Kaenx-Creator/wiki/Icons">Icon</a> which will be displayed on the left</td>
+    </tr>
+    <tr>
         <th align="left">Is InLine</th>
         <td>ParameterBlock won't be displayed in the left navigation</td>
     </tr>

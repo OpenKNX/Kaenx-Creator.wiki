@@ -12,6 +12,10 @@ A Separator separates [Parameters](/OpenKNX/Kaenx-Creator/wiki/Dynamic_Parameter
         <td>Row and Column if <a href="/OpenKNX/Kaenx-Creator/wiki/Dynamic_ParameterBlock">ParameterBlock</a> Layout is Grid/Table</td>
     </tr>
     <tr>
+        <th align="left">Icon</th>
+        <td>Select the <a href="/OpenKNX/Kaenx-Creator/wiki/Icons">Icon</a> which will be displayed on the left</td>
+    </tr>
+    <tr>
         <th align="left">ID</th>
         <td>Unique ID will be generated automaticly on <a href="/OpenKNX/Kaenx-Creator/wiki/Publish">Publish</a> or <a href="/OpenKNX/Kaenx-Creator/wiki/ProdViewer">ProdViewer</a></td>
     </tr>
