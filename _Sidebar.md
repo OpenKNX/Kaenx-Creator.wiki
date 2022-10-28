@@ -5,6 +5,7 @@
 * **[Catalog](https://github.com/OpenKNX/Kaenx-Creator/wiki/Catalog)**
 * **[Hardware](https://github.com/OpenKNX/Kaenx-Creator/wiki/Hardware)**
 * **[Baggages](https://github.com/OpenKNX/Kaenx-Creator/wiki/Baggages)**
+* **[Icons](https://github.com/OpenKNX/Kaenx-Creator/wiki/Icons)**
 * **[Application](https://github.com/OpenKNX/Kaenx-Creator/wiki/Application)**
 * **[ProdViewer](https://github.com/OpenKNX/Kaenx-Creator/wiki/ProdViewer)**
 * **[Save/Templates](https://github.com/OpenKNX/Kaenx-Creator/wiki/Save)**
