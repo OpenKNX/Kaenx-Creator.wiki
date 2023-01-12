@@ -33,6 +33,7 @@ You can also communicate with the device read/write memory/property and set the 
                 <li>ConnectionLess - Connection to KNX-Bus but only broadcast</li>
                 <li>ConnectionOriented - Direct connection to a device</li>
             </ul>
+            Parameter progress
         </td>
     </tr>
     <tr>
@@ -56,3 +57,82 @@ You can also communicate with the device read/write memory/property and set the 
         <td><b>Not implemented yet</b>Select a <a href="/OpenKNX/Kaenx-Creator/wiki/Version_Parameter">Parameter</a> for the <a href="/OpenKNX/Kaenx-Creator/wiki/Dynamic_DynamicText">dynamic Text</a></td>
     </tr>
 </table>
+
+## Function
+The button will trigger the function which will you can edit at the bottom.  
+The function has three parameters. With them you can access Parameters from the ETS or connect to the selected device.  
+```javascript
+function buttonXXXX(device, online, progress, context) {
+    //your code here
+    var para = device.getParameterById("P-1_R-1");
+    para.value = "1";
+}
+```
+
+### Parameter device
+This object gives access to the device instance data.  
+It has following Methods:
+|Method|Description|Returns|
+|---|---|---|
+|getMessage(number)|Get a [Message](/OpenKNX/Kaenx-Creator/wiki/Version_Message) by it's Id|string|
+|getParameterById(string)|Get a [ParameterRef](/OpenKNX/Kaenx-Creator/wiki/Version_ParameterRef) by using it's id like `P-1_R-1`|[ParameterObject](#parameterobject)|
+|getParameterbyName(string)|Get a [ParameterRef](/OpenKNX/Kaenx-Creator/wiki/Version_ParameterRef) by using it's Name Attribute|[ParameterObject](#parameterobject)|
+
+### Parameter online
+This object gives you access to the physical device.  
+You can read/write in Memory/Properties.  
+|Method|Description|Returns|
+|---|---|---|
+|connect()|Connects to the device|-|
+|disconnect()|Disconnects from the device|-|
+|readDeviceDescriptor()|Read [MaskVersion](/OpenKNX/Kaenx-Creator/wiki/Other_MaskVersion)|Number|
+|readFunctionProperty(objidx, propid, data)|Reads the state of a function property|Byte Array|
+|invokeFunctionProperty(ibjidx, propid, data)|Execute a function property|Byte Array|
+|readProperty(objidx, propid, propType, startElement, count)|Reads the value of a data property|Byte Array|
+|writeProperty(objidx, propid, propType, startElement, count, data, verify)|Write the value of a data property|-|
+|readMemory(startaddr, size)|Read from the device memory|Byte Array|
+|writeMemory(startaddr, data, verify)|Write to the device memory|-|
+|readUserMemory(startaddr, size)|Read from the device user memoy|Byte Array|
+|writeUserMemory(startaddr, data, verify)|Write to the device user memory|-|
+|restart()|Restart the device|-|
+
+### Parameter progress
+This objects gives you access to the progress in the ActionView in the ETS.  
+You can set the progressbar and the text.
+|Method|Description|Returns|
+|---|---|---|
+|setProgress(percent)|0 = hidden ; <0 = interminate;>= 0 = show progress|-|
+|setText(text)|Sets the displayed text with the progressbar|-|
+|isCanceled()|Returns true if the action ist canceled by the user|Bool|
+
+### Parameter context
+This object was defined by you with the `EventHandler Parameter`.  
+The JSON will be parsed and is accessable as an object.  
+For example with `{ Factor = 2 }`:
+```Javascript
+var value = 15;
+var doubled = value * context.Factor;
+```
+
+
+### ParameterObject
+With the ParameterObject you can change the value of it or read some properties.  
+|Property|Type|Description|Acces|
+|---|---|---|---|
+|isActive|bool|Gets the current activity state of the device parameter after evaluation of the choose/when conditions|read-only|
+|name|string|Gets the ParameterRef Name|read-only|
+|parameterRefId|string|Gets the full ParameterRef ID|read-only|
+|value|see list below|Gets or sets the current parameter value|read-write|
+
+|ParameterType|Value Type|
+|---|---|
+|Number|Number|
+|Restriction|Number/String|
+|Text|String|
+|Float|Number|
+|Time|Number|
+|Date|String (yyyy-mm-dd)|
+|IPAddress|String|
+|Color|Number (as RGB value)|
+|RawData|Array or Uint8Array|
+>None and Picture are not listed because they have no value.
