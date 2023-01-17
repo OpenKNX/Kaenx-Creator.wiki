@@ -75,8 +75,7 @@ It has following Methods:
 |Method|Description|Returns|
 |---|---|---|
 |getMessage(number)|Get a [Message](/OpenKNX/Kaenx-Creator/wiki/Version_Message) by it's Id|string|
-|getParameterById(string)|**ETS5 only** Get a [ParameterRef](/OpenKNX/Kaenx-Creator/wiki/Version_ParameterRef) by using it's id like `P-1_R-1`|[ParameterObject](#parameterobject)|
-|getParameterById(number)|**ETS6 only** Get a [ParameterRef](/OpenKNX/Kaenx-Creator/wiki/Version_ParameterRef) by using it's id like `??` (don't know how it works)|[ParameterObject](#parameterobject)|
+|getParameterById(string)|Get a [ParameterRef](/OpenKNX/Kaenx-Creator/wiki/Version_ParameterRef) by using it's id like `P-1_R-1`|[ParameterObject](#parameterobject)|
 |getParameterbyName(string)|Get a [ParameterRef](/OpenKNX/Kaenx-Creator/wiki/Version_ParameterRef) by using it's Name Attribute|[ParameterObject](#parameterobject)|
 
 ### Parameter online
