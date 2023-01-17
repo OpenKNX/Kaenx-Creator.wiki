@@ -42,7 +42,7 @@ You can also communicate with the device read/write memory/property and set the 
     </tr>
     <tr>
         <th align="left">Icon</th>
-        <td><b>Not implemented yet</b>Select the <a href="/OpenKNX/Kaenx-Creator/wiki/Icons">Icon</a> which will be displayed on the left</td>
+        <td>Select the <a href="/OpenKNX/Kaenx-Creator/wiki/Icons">Icon</a> which will be displayed on the left</td>
     </tr>
     <tr>
         <th align="left">Name</th>
@@ -54,9 +54,14 @@ You can also communicate with the device read/write memory/property and set the 
     </tr>
     <tr>
         <th align="left">Text Parameter</th>
-        <td><b>Not implemented yet</b>Select a <a href="/OpenKNX/Kaenx-Creator/wiki/Version_Parameter">Parameter</a> for the <a href="/OpenKNX/Kaenx-Creator/wiki/Dynamic_DynamicText">dynamic Text</a></td>
+        <td>Select a <a href="/OpenKNX/Kaenx-Creator/wiki/Version_Parameter">Parameter</a> for the <a href="/OpenKNX/Kaenx-Creator/wiki/Dynamic_DynamicText">dynamic Text</a></td>
     </tr>
 </table>
+
+XML Example:
+```XML
+<Button Id="M-00FA_A-AF00-20-EC2E_B-1" Text="Parameter toggeln" EventHandler="buttonXXXX" Icon="no" />
+```
 
 ## Function
 The button will trigger the function which will you can edit at the bottom.  
@@ -103,7 +108,7 @@ You can set the progressbar and the text.
 |---|---|---|
 |setProgress(percent)|0 = hidden ; <0 = interminate;>= 0 = show progress|-|
 |setText(text)|Sets the displayed text with the progressbar|-|
-|isCanceled()|Returns true if the action ist canceled by the user|Bool|
+|isCanceled()|Returns true if the action is canceled by the user|Bool|
 
 ### Parameter context
 This object was defined by you with the `EventHandler Parameter`.  
