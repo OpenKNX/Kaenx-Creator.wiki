@@ -64,8 +64,8 @@ XML Example:
 ```
 
 ## Function
-The button will trigger the function which will you can edit at the bottom.  
-The function has three parameters. With them you can access Parameters from the ETS or connect to the selected device.  
+The button will trigger the function which you can edit at the bottom.  
+The function has four parameters. With them you can access Parameters from the ETS or connect to the selected device.  
 ```javascript
 function buttonXXXX(device, online, progress, context) {
     //your code here
@@ -84,7 +84,7 @@ It has following Methods:
 |getParameterbyName(string)|Get a [ParameterRef](/OpenKNX/Kaenx-Creator/wiki/Version_ParameterRef) by using it's Name Attribute|[ParameterObject](#parameterobject)|
 
 ### Parameter online
-This object gives you access to the physical device.  
+This object gives you access to the physical device. (Only if Conectiontype is **not** ConnectionLess)  
 You can read/write in Memory/Properties.  
 |Method|Description|Returns|
 |---|---|---|
@@ -102,7 +102,7 @@ You can read/write in Memory/Properties.
 |restart()|Restart the device|-|
 
 ### Parameter progress
-This objects gives you access to the progress in the ActionView in the ETS.  
+This objects gives you access to the progress in the ActionView in the ETS. (Only if Conectiontype is **not** ConnectionLess)  
 You can set the progressbar and the text.
 |Method|Description|Returns|
 |---|---|---|

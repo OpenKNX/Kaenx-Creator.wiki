@@ -40,9 +40,10 @@ Let's see it in the Creator Tool:
             <ul>
                 <li>List (Default)</li>
                 <li>Grid</li>
-                <li>Table</li>
+                <li>Table (same like grid but with borders)</li>
             </ul>
-            Parameters in Grid/Table can use the Cell propertie to place them
+            Parameters in Grid/Table can use the Cell propertie to place them<br/>
+            First Row/Column is 1!
         </td>
     </tr>
     <tr>
