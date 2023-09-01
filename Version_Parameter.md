@@ -26,7 +26,7 @@ The user can edit parameters which control the behavier of your device.
         <th align="left">ID</th>
         <td>This is the ID of the Parameter.<br />
         You can set it manually or automaticly.<br />
-        It will be calculated automaticly if not set at [Publish](/OpenKNX/Kaenx-Creator/wiki/Publish) or [ProdViewer](/OpenKNX/Kaenx-Creator/wiki/ProdViewer(</td>
+        It will be calculated automaticly if not set at <a href="/OpenKNX/Kaenx-Creator/wiki/Publish">Publish</a> or <a href="/OpenKNX/Kaenx-Creator/wiki/ProdViewer">ProdViewer</a></td>
     </tr>
     <tr>
         <th align="left">Name</th>
@@ -75,6 +75,14 @@ The user can edit parameters which control the behavier of your device.
         <td>Default Value</td>
     </tr>
 </table>
+
+### Union
+![Union](/OpenKNX/Kaenx-Creator/wiki/Assets/Parameter_Union.JPG)  
+A Parameter can also be in a [Union](/OpenKnx/Kaenx-Creator/wiki/Version_Union).  
+This Option is only availible if you activated [Unions](/OpenKnx/Kaenx-Creator/wiki/Version_Union) in the [General](/OpenKnx/Kaenx-Creator/wiki/Version_General) Tab.  
+  
+This means a bunch of Parameters can be located at the same Memory Address.  
+
 
 XML Example
 ```XML
