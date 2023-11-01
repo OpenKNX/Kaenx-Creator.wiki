@@ -19,10 +19,6 @@ With an ComObject you can interact with other devices via the knx bus.
         </td>
     </tr>
     <tr>
-        <th align="left">Bit Offset</th>
-        <td>Set bit offset in Memory/Property</td>
-    </tr>
-    <tr>
         <th align="left">DataPointType</th>
         <td>You can set a specific DatapointType like:<br />
         1.xxx 1-bit<br />
