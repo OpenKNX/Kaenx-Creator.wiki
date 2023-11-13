@@ -29,7 +29,7 @@ Here are all [CatalogSections](/OpenKNX/Kaenx-Creator/wiki/Catalog#catalogsectio
 They will be displayed in the ETS Catalog to filter Manufacturer or Categories (Sensors, Actors, Gateway, etc.).  
 
 ##### M-XXXX/M-XXXX_A-XXXX-XX-XXXX.xml
-For each [Application](/OpenKNX/Kaenx-Creator/wiki/Version_General) in the KnxProd there is an xml file which contains the parameters, comobjects and oll other stuff.  
+For each [Application](/OpenKNX/Kaenx-Creator/wiki/Application) in the KnxProd there is an xml file which contains the parameters, comobjects and oll other stuff.  
 The pattern for the Id is: M-[ManuId]_A-[ApplicationNumber]-[ApplicationVersion]-[ApplicationHash]. 
 The ApplicationHash is calculated when published so don't worry about that.
   

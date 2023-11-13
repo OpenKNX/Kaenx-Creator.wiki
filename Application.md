@@ -1,4 +1,4 @@
-![Overview](/OpenKNX/Kaenx-Creator/wiki/Assets/Application_Overview.JPG)  
+![Overview](/OpenKNX/Kaenx-Creator/wiki/Assets/General_Application.JPG)  
 This is the view where you can edit your Application.
 
 

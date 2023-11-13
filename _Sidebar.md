@@ -6,7 +6,6 @@
 * **[Hardware](https://github.com/OpenKNX/Kaenx-Creator/wiki/Hardware)**
 * **[Baggages](https://github.com/OpenKNX/Kaenx-Creator/wiki/Baggages)**
 * **[Icons](https://github.com/OpenKNX/Kaenx-Creator/wiki/Icons)**
-* **[Application](https://github.com/OpenKNX/Kaenx-Creator/wiki/Application)**
 * **[ProdViewer](https://github.com/OpenKNX/Kaenx-Creator/wiki/ProdViewer)**
 * **[Save/Templates](https://github.com/OpenKNX/Kaenx-Creator/wiki/Save)**
 * **[Import](https://github.com/OpenKNX/Kaenx-Creator/wiki/Import)**
@@ -22,7 +21,7 @@
 * **[Parameter](https://github.com/OpenKNX/Kaenx-Creator/wiki/Version_Parameter)**
 * **[ParameterRef](https://github.com/OpenKNX/Kaenx-Creator/wiki/Version_ParameterRef)**
 * **[ComObject](https://github.com/OpenKNX/Kaenx-Creator/wiki/Version_ComObject)**
-* **[ComObjectsRef](https://github.com/OpenKNX/Kaenx-Creator/wiki/Version_ComObjectRef)**
+* **[ComObjectRef](https://github.com/OpenKNX/Kaenx-Creator/wiki/Version_ComObjectRef)**
 * **[Message](https://github.com/OpenKNX/Kaenx-Creator/wiki/Version_Message)**
 * **[LoadProcedure](https://github.com/OpenKNX/Kaenx-Creator/wiki/Version_LoadProcedure)**
 * **[Helptexts](https://github.com/OpenKNX/Kaenx-Creator/wiki/Version_Helptext)**

@@ -1,7 +1,6 @@
-![Overview](/OpenKNX/Kaenx-Creator/wiki/Assets/Hardware_Overview.JPG)  
-This is the view where you can edit the Catalog.xml.  
+![Overview](/OpenKNX/Kaenx-Creator/wiki/Assets/General_Hardware.JPG)  
+This is the view where you can edit the hardware specific options.  
 
-## General
 <table>
     <tr>
         <th>Property</th>
@@ -17,7 +16,7 @@ This is the view where you can edit the Catalog.xml.
     </tr>
     <tr>
         <th align="left">Device has an Applicationprogram</th>
-        <td><a href="/OpenKNX/Kaenx-Creator/wiki/Application">Yes</a> it has otherwise you wouldn't use my tool ;)</td>
+        <td>Yes it has otherwise you wouldn't use my tool ;)</td>
     </tr>
     <tr>
         <th align="left">Device has a second Applicationprogram</th>
@@ -36,8 +35,16 @@ This is the view where you can edit the Catalog.xml.
         <td>Does it use KNXnet/IP? (like Routers oder KNX-IP Devces)</td>
     </tr>
     <tr>
+        <th align="left">Device is REG</th>
+        <td>Check if your device can be mounted in a power distributor</td>
+    </tr>
+    <tr>
         <th align="left">Name</th>
         <td>For internal use only</td>
+    </tr>
+    <tr>
+        <th align="left">Ordernumber</th>
+        <td>Has to be unique. It has nothing to do with <a href="/OpenKNX/Kaenx-Creator/wiki/Other_Properties">PID_PROPERTY</a></td>
     </tr>
     <tr>
         <th align="left">Serialnumber</th>
@@ -53,30 +60,8 @@ This is the view where you can edit the Catalog.xml.
     </tr>
 </table>
 
-## Devices
-![Devices](/OpenKNX/Kaenx-Creator/wiki/Assets/Hardware_Devices.JPG)
-To add a new Device just select the last row and enter a new Name.  
-Text and Description will be displayes on import an in the ETS Catalog.  
-<table>
-    <tr>
-        <th>Property</th>
-        <th>Description</th>
-    </tr>
-    <tr>
-        <th align="left">Device is REG</th>
-        <td>Check if your device can be mounted in a power distributor</td>
-    </tr>
-    <tr>
-        <th align="left">Ordernumber</th>
-        <td>Has to be unique. It has nothing to do with <a href="/OpenKNX/Kaenx-Creator/wiki/Other_Properties">PID_PROPERTY</a></td>
-    </tr>
-</table>
-
-## Applications
-![Devices](/OpenKNX/Kaenx-Creator/wiki/Assets/Hardware_Applications.JPG)  
-Simply select an [Application](/OpenKNX/Kaenx-Creator/wiki/Application) which is supported by this Hardware.
-> Versions can be selected when you [publish](/OpenKNX/Kaenx-Creator/wiki/Publish) your [Application](/OpenKNX/Kaenx-Creator/wiki/Application)
-
+## Applications  
+Since there is only one Application per file you can't select one.  
 XML Example:
 ```XML
 <Hardware Id="M-00FA_H-01-1" Name="Push Button 6-fold" SerialNumber="1" VersionNumber="1" BusCurrent="10" HasIndividualAddress="true" HasApplicationProgram="true">
