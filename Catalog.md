@@ -1,4 +1,4 @@
-![Overview](/OpenKNX/Kaenx-Creator/wiki/Assets/Catalog_Overview.JPG)  
+![Overview](/OpenKNX/Kaenx-Creator/wiki/Assets/General_Catalog.JPG)  
 This is the view where you can edit the Catalog.xml.  
 
 ## CatalogSection
@@ -8,10 +8,9 @@ You can edit the Text in all supported Languages here.
   
 You can use the [Naming Conventions from OpenKNX](https://github.com/OpenKNX/OpenKNX/wiki/Naming-Conventions#device-names) to struct your Catalog
 
-## CatalogItem
-![Item](/OpenKNX/Kaenx-Creator/wiki/Assets/Catalog_Item.JPG)  
+## CatalogItem  
 When you make an CatalogItem just uncheck "Element is a category".  
-Now you can select the [Hardware](/OpenKNX/Kaenx-Creator/wiki/Hardware)
+Your Application will be exported here.  
 But Attention!! The Number of a CatalogItem **has to be** an **Unsigned Interger** (only positive numbers).
 
 XML Example
