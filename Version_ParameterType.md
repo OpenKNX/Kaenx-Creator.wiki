@@ -207,16 +207,18 @@ XML Example
 ### Time
 SizeInBit shall not be greate than 64.  
 You can set the base value to:  
- - Hours
- - Minutes
- - Seconds
- - 100 Milliseconds
- - 10 Milliseconds
- - Milliseconds
- - PackedSecondsAndMilliseconds
- - PackedDaysHoursMinutesAndSeconds
- - PackedMinutesSecondsAndMilliseconds
-
+|Unit|Default UIHint|
+|---|---|
+|Hours|Duration_hhmm (mm is always 0)|
+|Minutes|Duration_hhmm|
+|Seconds|Duration_hhmmss|
+|100 Milliseconds|Duration_hhmmssf|
+|10 Milliseconds|Duration_hhmmssff|
+|Milliseconds|Duration_hhmmssfff|
+|PackedSecondsAndMilliseconds|Duration_hhmmssfff|
+|PackedDaysHoursMinutesAndSeconds|Duration_hhmmss|
+|PackedMinutesSecondsAndMilliseconds|Duration_hhmmssfff|
+  
 The entered time or duration will then be stored in this base unit.  
 |Package|Size|Encoding|
 |---|---|---|
@@ -230,6 +232,10 @@ m = minutes
 h = hours  
 d = days
   
+> **INFO** Duration for hhmm, hhmmss, hhmmssf, hhmmssff, hhmmssfff: hh can be > 23.
+
+> **INFO** Note: the maximum duration that can be entered in ETS is 99:59:59.999.  
+
 This is how it will look in ETS:  
 ![Text ETS](/OpenKNX/Kaenx-Creator/wiki/Assets/ParameterType_Time.JPG)  
   
