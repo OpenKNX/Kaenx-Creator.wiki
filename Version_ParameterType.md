@@ -28,6 +28,7 @@ A ParameterType describes what your Parameter is, how it will be displayed and i
             <a href="/OpenKNX/Kaenx-Creator/wiki/Version_ParameterType#number">Number</a><br />
             <a href="/OpenKNX/Kaenx-Creator/wiki/Version_ParameterType#picture">Picture</a><br />
             <a href="/OpenKNX/Kaenx-Creator/wiki/Version_ParameterType#text">Text</a><br />
+            <a href="/OpenKNX/Kaenx-Creator/wiki/Version_ParameterType#time">Time</a><br />
         </td>
     </tr>
     <tr>
@@ -200,6 +201,41 @@ This is how it will look in ETS:
 XML Example
 ```XML
 <TypeText SizeInBit="80" />
+```
+------------
+
+### Time
+SizeInBit shall not be greate than 64.  
+You can set the base value to:  
+ - Hours
+ - Minutes
+ - Seconds
+ - 100 Milliseconds
+ - 10 Milliseconds
+ - Milliseconds
+ - PackedSecondsAndMilliseconds
+ - PackedDaysHoursMinutesAndSeconds
+ - PackedMinutesSecondsAndMilliseconds
+
+The entered time or duration will then be stored in this base unit.  
+|Package|Size|Encoding|
+|---|---|---|
+|SecondsAndMilliseconds|2 Bytes|ffssssss ffffffff|
+|DaysHoursMinutesAndSeconds|3 Bytes|dddhhhhh mmmmmmmm ssssssss|
+|MinutesSecondsAndMilliseconds|3 Bytes|mmmmmmmm ffssssss ffffffff| 
+
+> f = milliseconds  
+s = seconds  
+m = minutes  
+h = hours  
+d = days
+  
+This is how it will look in ETS:  
+![Text ETS](/OpenKNX/Kaenx-Creator/wiki/Assets/ParameterType_Time.JPG)  
+  
+XML Example
+```XML
+<TypeTime Unit="Seconds" UIHint="Time_hhmmss" minInclusive="0" maxInclusive="14400" SizeInBit="14" />
 ```
 ------------
 
