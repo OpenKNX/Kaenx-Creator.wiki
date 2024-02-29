@@ -195,7 +195,7 @@ Size **has to** be dividable by 8.
 So a string with 10 characters will need size 80.  
 10 will also be the length limit in ETS.  
   
-This is how it will look in ETS:
+This is how it will look in ETS:  
 ![Text ETS](/OpenKNX/Kaenx-Creator/wiki/Assets/ParameterType_Text.JPG)  
   
 XML Example
