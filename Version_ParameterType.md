@@ -222,9 +222,12 @@ You can set the base value to:
 The entered time or duration will then be stored in this base unit.  
 |Package|Size|Encoding|
 |---|---|---|
-|SecondsAndMilliseconds|2 Bytes|ffssssss ffffffff|
-|DaysHoursMinutesAndSeconds|3 Bytes|dddhhhhh mmmmmmmm ssssssss|
-|MinutesSecondsAndMilliseconds|3 Bytes|mmmmmmmm ffssssss ffffffff| 
+|SecondsAndMilliseconds|2 Bytes|fffffff ffssssss (upper 2 bits!)|
+|2s 500ms||F4h 42h|
+|DaysHoursMinutesAndSeconds|3 Bytes|ssssssss mmmmmmmm dddhhhhh|
+|2d 8h 20m 10s||0Ah 14H 48h|
+|MinutesSecondsAndMilliseconds|3 Bytes|ffffffff ffssssss mmmmmmmm (upper 2 bits!)|
+|1m 20s 500ms||F4h 5ah 01h
 
 > f = milliseconds  
 s = seconds  
