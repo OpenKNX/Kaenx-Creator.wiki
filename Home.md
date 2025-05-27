@@ -47,9 +47,9 @@ graph TD
     G(Hardware) --> |1-n| E
     G --> |1-n| F
 ```
-It starts with the Catalog. The Catalog will be displayes by teh ETS to filter Manufacturer or categories.  
+It starts with the Catalog. The Catalog will be displayed by the ETS to filter Manufacturer or categories.  
 Each category is a [CatalogSection](/OpenKNX/Kaenx-Creator/wiki/Catalog#catalogsection).  
-A Section can contain more [CatalogSections](/OpenKNX/Kaenx-Creator/wiki/Catalog#catalogsection) or one or more [CatalogItems](/OpenKNX/Kaenx-Creator/wiki/Catalog#catalogitem).  
+A Section can contain many [CatalogSections](/OpenKNX/Kaenx-Creator/wiki/Catalog#catalogsection) or one or more [CatalogItems](/OpenKNX/Kaenx-Creator/wiki/Catalog#catalogitem).  
 A [CatalogItem](/OpenKNX/Kaenx-Creator/wiki/Catalog#catalogitem) will be displayed by the ETS when you want to import a Product in your Project or when you want to import a new KnxProd.  
 The [CatalogItem](/OpenKNX/Kaenx-Creator/wiki/Catalog#catalogitem) points to a Hardware (in the Hardware.xml) and a specific ApplicationVersion.  
   
